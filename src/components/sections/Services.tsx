@@ -77,9 +77,7 @@ export function Services({ locale, dictionary }: ServicesProps) {
         <Reveal>
           <div className="flex flex-col items-start gap-6 border-b border-[var(--color-border)] py-12 md:flex-row md:items-center md:justify-between md:gap-10 md:px-8 md:py-14">
             <p className="font-serif text-[clamp(22px,2.4vw,32px)] leading-[1.15] font-light tracking-[-0.02em] md:max-w-[28ch]">
-              <span className="text-white">
-                {dictionary.common.letsTalk}
-              </span>
+              <span className="text-white">{dictionary.common.letsTalk}</span>
             </p>
             <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
               {/* `/services` holds the deliverables, the process and the FAQ —
@@ -108,7 +106,7 @@ export function Services({ locale, dictionary }: ServicesProps) {
                 href={localizedPath(locale, '/contact')}
                 className="inline-flex h-12 items-center gap-2 rounded-full border border-white bg-white px-6 text-[15px] leading-none text-black transition-colors duration-200 hover:bg-transparent hover:text-white"
               >
-                {dictionary.nav.contact}
+                {dictionary.cta.label}
               </Link>
             </div>
           </div>

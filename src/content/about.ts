@@ -258,15 +258,15 @@ export const aboutChapters: ContentSection[] = [
     },
     paragraphs: {
       en: [
-        'With 1.5+ years in the field, I’m now a Product Designer at Code Theorem in Ahmedabad, working on client products in a team alongside developers. The work runs across design systems, web UI, mobile app design and SaaS product design, and I’m completing my MCA at Bhagwan Swaminarayan Institute of Technology alongside it.',
+        'With 2+ years in the field, I’m now a Product Designer at Code Theorem in Ahmedabad, working on client products in a team alongside developers. The work runs across design systems, web UI, mobile app design and SaaS product design, and I’m completing my MCA at Bhagwan Swaminarayan Institute of Technology alongside it.',
         'I also keep taking on freelance and collaborative projects outside that role, particularly design system work, SaaS dashboards, and web UI that has to go from Figma to a live, responsive site, usually for founders and small teams who want both the design file and a working build.',
       ],
       es: [
-        'Con más de un año y medio de experiencia, actualmente trabajo como Product Designer en Code Theorem en Ahmedabad, colaborando en productos para clientes codo a codo con desarrolladores. Mi labor abarca sistemas de diseño, interfaces web, apps móviles y SaaS, mientras completo mi máster MCA en el Bhagwan Swaminarayan Institute of Technology.',
+        'Con más de 2 años de experiencia, actualmente trabajo como Product Designer en Code Theorem en Ahmedabad, colaborando en productos para clientes codo a codo con desarrolladores. Mi labor abarca sistemas de diseño, interfaces web, apps móviles y SaaS, mientras completo mi máster MCA en el Bhagwan Swaminarayan Institute of Technology.',
         'En paralelo, continúo realizando proyectos freelance y de consultoría, especialmente en sistemas de diseño, dashboards SaaS e interfaces web que requieren pasar de Figma a un sitio responsive en producción, ideal para fundadores que buscan diseño y código integrado.',
       ],
       fr: [
-        'Avec plus d\'un an et demi d\'expérience, je suis aujourd\'hui Product Designer chez Code Theorem à Ahmedabad, travaillant sur des produits clients au sein d\'équipes pluridisciplinaires avec des développeurs. Mon activité couvre les design systems, le web, le mobile et le SaaS, tout en finalisant mon MCA au Bhagwan Swaminarayan Institute of Technology.',
+        'Avec plus de 2 ans d’expérience, je suis aujourd\'hui Product Designer chez Code Theorem à Ahmedabad, travaillant sur des produits clients au sein d\'équipes pluridisciplinaires avec des développeurs. Mon activité couvre les design systems, le web, le mobile et le SaaS, tout en finalisant mon MCA au Bhagwan Swaminarayan Institute of Technology.',
         'Je poursuis également des collaborations freelance en parallèle, notamment sur des design systems, des dashboards SaaS et des intégrations web complètes de Figma vers le site en ligne responsive, à destination de créateurs recherchant à la fois la maquette et le code.',
       ],
     },

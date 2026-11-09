@@ -21,7 +21,7 @@ export function SelectedWork({ locale, dictionary }: SelectedWorkProps) {
   const right = featuredProjects.filter((_, index) => index % 2 === 1)
 
   return (
-    <section className="px-5 py-16 md:px-10 md:py-32">
+    <section id="work" className="scroll-mt-24 px-5 py-16 md:px-10 md:py-32">
       <div className="shell">
         <SplitHeading className="mb-12 font-serif text-[clamp(32px,4.5vw,64px)] leading-[1.05] font-light tracking-[-0.03em] md:mb-16">
           {dictionary.common.selectedWork}

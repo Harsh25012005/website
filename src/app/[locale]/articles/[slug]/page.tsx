@@ -17,6 +17,7 @@ import {
   breadcrumbSchema,
   articleSchema,
   webPageSchema,
+  faqSchema,
 } from '@/lib/schema'
 
 type PageProps = { params: Promise<{ locale: string; slug: string }> }
@@ -95,6 +96,16 @@ export default async function ArticlePage({ params }: PageProps) {
             { name: 'Articles', path: '/articles' },
             { name: article.title[locale], path: `/articles/${slug}` },
           ]),
+          ...(article.faqs && article.faqs.length > 0
+            ? [
+                faqSchema(
+                  article.faqs.map((faq) => ({
+                    question: faq.question[locale],
+                    answer: faq.answer[locale],
+                  })),
+                ),
+              ]
+            : []),
         )}
       />
 
@@ -163,6 +174,38 @@ export default async function ArticlePage({ params }: PageProps) {
               ))}
             </div>
           </Reveal>
+
+          {article.quickTakeaways?.[locale]?.length ? (
+            <Reveal className="mt-10 md:mt-12">
+              <aside
+                aria-label={dictionary.common.keyTakeaways}
+                className="rounded-xl border border-[var(--color-border)] bg-[rgba(255,255,255,0.02)] p-6 md:p-8"
+              >
+                <div className="flex items-center gap-3">
+                  <span
+                    aria-hidden
+                    className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.6)]"
+                  />
+                  <h2 className="text-[11px] font-medium tracking-[0.16em] uppercase text-[var(--color-text)]">
+                    {dictionary.common.keyTakeaways}
+                  </h2>
+                </div>
+                <ul className="mt-5 space-y-3.5 border-t border-[var(--color-border)] pt-5">
+                  {article.quickTakeaways[locale].map((takeaway, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-3.5 text-[15px] leading-[1.6] text-[var(--color-text-soft)] md:text-[1rem]"
+                    >
+                      <span className="mt-0.5 font-mono text-[12px] text-[var(--color-text-muted)] shrink-0">
+                        0{idx + 1}
+                      </span>
+                      <span>{takeaway}</span>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            </Reveal>
+          ) : null}
 
           {article.sections.map((section) => (
             <div key={section.heading[locale]} className="mt-16 md:mt-24">
@@ -236,6 +279,47 @@ export default async function ArticlePage({ params }: PageProps) {
           ) : null}
         </div>
       </article>
+
+      {article.faqs && article.faqs.length > 0 ? (
+        <section
+          className="border-t border-[var(--color-border)] px-5 py-16 md:px-10 md:py-24"
+          aria-labelledby="article-faq-heading"
+        >
+          <div className="shell max-w-[70rem]">
+            <Reveal>
+              <h2
+                id="article-faq-heading"
+                className="max-w-[16ch] font-serif text-[clamp(28px,3.6vw,46px)] leading-[1.1] font-light tracking-[-0.03em]"
+              >
+                {dictionary.common.commonQuestions}
+              </h2>
+            </Reveal>
+
+            <div className="mt-10 border-t border-[var(--color-border)] md:mt-14">
+              {article.faqs.map((faq) => (
+                <Reveal key={faq.question[locale]}>
+                  <details className="group border-b border-[var(--color-border)]">
+                    <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 text-[1.0625rem] leading-[1.4] text-[var(--color-text)] transition-colors hover:text-white md:py-8 md:text-[1.1875rem] [&::-webkit-details-marker]:hidden">
+                      <h3 className="max-w-[46ch] font-normal">
+                        {faq.question[locale]}
+                      </h3>
+                      <span
+                        aria-hidden
+                        className="mt-1 shrink-0 text-[var(--color-text-muted)] transition-transform duration-300 group-open:rotate-45"
+                      >
+                        +
+                      </span>
+                    </summary>
+                    <p className="max-w-[62ch] pb-6 text-[15px] leading-[1.6] text-[var(--color-text-muted)] md:pb-8 md:text-[1.0625rem]">
+                      {faq.answer[locale]}
+                    </p>
+                  </details>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       {relatedWork.length > 0 || relatedServices.length > 0 ? (
         <section className="border-t border-[var(--color-border)] px-5 py-16 md:px-10 md:py-20">

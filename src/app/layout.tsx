@@ -114,7 +114,8 @@ export const metadata: Metadata = {
     // `buildMetadata`, or the name lands twice.
     template: `%s - ${site.name}`,
   },
-  description: `Portfolio of ${site.name}, a freelance ${site.role.en.toLowerCase()} in ${site.location.en}. Design systems, web UI, mobile app and SaaS product design, built in React and Next.js.`,
+  description:
+    'I design mobile apps, websites and SaaS dashboards for founders and small teams. Based in Ahmedabad. Email me your project.',
   applicationName: site.name,
   manifest: '/manifest.webmanifest',
   robots: { index: true, follow: true },

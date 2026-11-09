@@ -199,7 +199,7 @@ export function MobileMenu({
               onClick={onClose}
               className="inline-flex h-14 items-center rounded-full border border-white bg-white px-7 text-[16px] leading-none text-black transition-colors duration-200 hover:bg-transparent hover:text-white"
             >
-              {dictionary.nav.contact}
+              {dictionary.cta.label}
             </Link>
           </div>
         </nav>

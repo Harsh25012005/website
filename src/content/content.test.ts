@@ -107,6 +107,24 @@ describe('articles', () => {
       expect(Number.isNaN(Date.parse(article.date))).toBe(false)
     }
   })
+
+  it('carries quick takeaways and faqs for every locale when defined', () => {
+    for (const article of articles) {
+      if (article.quickTakeaways) {
+        for (const locale of locales) {
+          expect(article.quickTakeaways[locale]?.length).toBeGreaterThan(0)
+        }
+      }
+      if (article.faqs) {
+        for (const faq of article.faqs) {
+          for (const locale of locales) {
+            expect(faq.question[locale]).toBeTruthy()
+            expect(faq.answer[locale]).toBeTruthy()
+          }
+        }
+      }
+    }
+  })
 })
 
 /**

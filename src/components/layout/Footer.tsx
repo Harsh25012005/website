@@ -7,7 +7,12 @@ import { ConvergeLines } from '@/components/motion/ConvergeLines'
 import { Reveal } from '@/components/motion/Reveal'
 import { getLenis } from '@/components/motion/SmoothScroll'
 import { LanguageSwitcher } from './LanguageSwitcher'
-import { site, footerNavigation, legalNavigation } from '@/content/site'
+import {
+  site,
+  footerNavigation,
+  legalNavigation,
+  projectMailto,
+} from '@/content/site'
 import { localizedPath, type Locale } from '@/lib/i18n'
 import type { Dictionary } from '@/content/dictionary'
 
@@ -29,9 +34,12 @@ export function Footer({ locale, dictionary }: FooterProps) {
 
   // Split at render so the cs translation lines up the same way; the first word
   // flies in from the left, whatever is left of the phrase from the right.
-  const [firstLine = dictionary.footer.collaborate, ...restWords] =
-    dictionary.footer.collaborate.split(/\s+/)
-  const secondLine = restWords.join(' ')
+  // Split at the middle word so both lines stay short enough for the display
+  // size, whatever the locale's label length.
+  const ctaWords = dictionary.cta.label.split(/\s+/)
+  const splitAt = Math.ceil(ctaWords.length / 2)
+  const firstLine = ctaWords.slice(0, splitAt).join(' ')
+  const secondLine = ctaWords.slice(splitAt).join(' ')
 
   // Pages are prerendered, so the markup carries the build year. Seeding state
   // with it keeps the first client render identical to the server output, then
@@ -80,16 +88,20 @@ export function Footer({ locale, dictionary }: FooterProps) {
           </p>
         </Reveal>
 
-        <Link
-          href={localizedPath(locale, '/contact')}
-          className="group block w-full font-serif text-[clamp(52px,13vw,180px)] leading-[0.95] font-light tracking-[-0.04em]"
-          data-cursor-label={dictionary.nav.contact}
+        <a
+          href={projectMailto}
+          className="group block w-full font-serif text-[clamp(40px,9vw,140px)] leading-[0.95] font-light tracking-[-0.04em]"
+          data-cursor-label={dictionary.cta.label}
         >
           <ConvergeLines start="top bottom" end="center center" scrub={1.8}>
             <CtaLine>{firstLine}</CtaLine>
             {secondLine ? <CtaLine>{secondLine}</CtaLine> : null}
           </ConvergeLines>
-        </Link>
+        </a>
+
+        <p className="mt-8 text-[0.9375rem] text-[var(--color-text-muted)]">
+          {dictionary.cta.replyTime}
+        </p>
       </div>
 
       <div className="shell relative z-10 mt-10 w-full md:mt-14">
@@ -110,7 +122,7 @@ export function Footer({ locale, dictionary }: FooterProps) {
           <div>
             <p
               aria-hidden
-              className="invisible mb-5 select-none text-[11px] tracking-[0.18em] uppercase"
+              className="invisible mb-5 text-[11px] tracking-[0.18em] uppercase select-none"
             >
               {dictionary.footer.menu}
             </p>

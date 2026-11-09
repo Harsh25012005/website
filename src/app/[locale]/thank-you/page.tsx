@@ -58,7 +58,7 @@ export default async function ThankYouPage({ params }: PageProps) {
           <div className="md:col-span-8 md:col-start-3">
             <Reveal y={12}>
               <p className="text-[11px] tracking-[0.18em] text-[var(--color-text-muted)] uppercase">
-                {dictionary.nav.contact}
+                {dictionary.cta.label}
               </p>
             </Reveal>
 

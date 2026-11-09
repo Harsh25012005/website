@@ -110,11 +110,13 @@ export type Article = {
   cover: ImageAsset
   badge?: ImageAsset
   intro: Localized<string[]>
+  quickTakeaways?: Localized<string[]>
   sections: {
     heading: Localized<string>
     paragraphs: Localized<string[]>
     image?: ImageAsset
   }[]
+  faqs?: Faq[]
   gallery: ImageAsset[]
   /** Case study slugs. Must resolve in `projects.ts`. */
   relatedProjects?: string[]

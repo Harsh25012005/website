@@ -73,11 +73,17 @@ export function ConvergeLines({
 
   return (
     <span ref={rootRef} className={cn('block', className)}>
-      {Children.toArray(children).map((line, index) => (
+      {Children.toArray(children).map((line, index, all) => (
         <span key={index} className="block">
           <span data-converge-line className="block will-change-transform">
             {line}
           </span>
+          {/* Lines are stacked blocks, so nothing visual separates them, but
+              text extraction (copy/paste, screen readers, crawlers) joins
+              block children with no gap: "Let's" + "Collaborate!" read as
+              "Let'sCollaborate!". A real whitespace node here fixes it at the
+              source for every caller and locale; it collapses between blocks. */}
+          {index < all.length - 1 ? ' ' : null}
         </span>
       ))}
     </span>

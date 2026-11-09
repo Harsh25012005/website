@@ -311,7 +311,7 @@ export default async function ServicePage({ params }: PageProps) {
                 href={localizedPath(locale, '/contact')}
                 className="inline-flex h-12 items-center gap-2 rounded-full border border-white bg-white px-6 text-[15px] leading-none text-black transition-colors duration-200 hover:bg-transparent hover:text-white"
               >
-                {dictionary.nav.contact}
+                {dictionary.cta.label}
               </Link>
             </div>
           </Reveal>

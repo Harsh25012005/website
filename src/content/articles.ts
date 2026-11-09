@@ -37,6 +37,26 @@ export const articles: Article[] = [
         'Je gagne ma vie en auditant et en repensant des produits en service, pas des visuels de concept, alors voici la liste plus courte : les évolutions du design UI/UX qui apparaissent réellement dans les briefs et qui tiennent aux tests d’utilisabilité cette année, et celles que je conseillerais malgré tout à un client d’ignorer.',
       ],
     },
+    quickTakeaways: {
+      en: [
+        'Prioritize contextual AI surfaced inside existing workflows rather than detached chatbots.',
+        'Apply motion with functional discipline: animate state changes that teach, not decorative flourishes.',
+        'Adopt system-wide prefers-reduced-motion as a performance and accessibility baseline.',
+        'Eliminate heavy multi-layer glassmorphism and cursor orbs that bloat main-thread render times.',
+      ],
+      es: [
+        'Prioriza la IA contextual dentro de los flujos de trabajo existentes en lugar de chatbots aislados.',
+        'Aplica animación con disciplina funcional: anima cambios de estado que enseñen, no adornos.',
+        'Adopta prefers-reduced-motion a nivel de sistema como base de rendimiento y accesibilidad.',
+        'Elimina el glassmorphism pesado multicapa y las estelas de cursor que saturan el hilo principal.',
+      ],
+      fr: [
+        'Priorisez l’IA contextuelle intégrée dans les flux existants plutôt que des chatbots isolés.',
+        'Appliquez les animations avec retenue fonctionnelle : n’animez que les changements d’état utiles.',
+        'Adoptez prefers-reduced-motion au niveau système comme standard d’accessibilité et de performance.',
+        'Éliminez le glassmorphism multicouche lourd et les orbes qui ralentissent le thread principal.',
+      ],
+    },
     sections: [
       {
         heading: {
@@ -174,6 +194,44 @@ export const articles: Article[] = [
             'Des panneaux en glassmorphism empilés sur trois niveaux, où la lisibilité chute à chaque couche de flou. Des taches qui suivent le curseur et des orbes en dégradé qui n’existent que comme décor et coûtent un vrai temps de rendu sur les appareils moins puissants. Des animations décoratives de "l’IA réfléchit" qui ajoutent trois secondes à une tâche qu’un état statique aurait accomplie instantanément. Aucune de ces choses ne fait avancer une tâche, et toutes apparaissent de façon disproportionnée dans les compilations de tendances parce qu’elles rendent bien en capture d’écran.',
             'Le point commun aux trois : elles sont optimisées pour les cinq premières secondes passées à regarder une image statique, pas pour la cinquantième fois qu’un utilisateur réel ouvre le produit pour accomplir quelque chose. Concevez pour la cinquantième fois, et la plupart de ce qui fait tendance cette année s’élimine de soi-même, sans bruit.',
           ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: {
+          en: 'What UI/UX design trends are actually worth adopting in 2026?',
+          es: '¿Qué tendencias de diseño UI/UX merece la pena adoptar en 2026?',
+          fr: 'Quelles tendances de design UI/UX valent la peine d’être adoptées en 2026 ?',
+        },
+        answer: {
+          en: 'In-workflow AI suggestions with provisional states, functional micro-animations tied to state transitions, and accessible, high-performance design systems built on strict token tiers.',
+          es: 'Sugerencias de IA contextuales con estados provisionales, microanimaciones funcionales ligadas a cambios de estado y design systems accesibles y de alto rendimiento.',
+          fr: 'Des suggestions d’IA contextuelles avec états provisoires, des micro-animations fonctionnelles liées aux états et des design systems accessibles et performants.',
+        },
+      },
+      {
+        question: {
+          en: 'How should AI interactions be designed inside SaaS applications?',
+          es: '¿Cómo deben diseñarse las interacciones de IA dentro de apps SaaS?',
+          fr: 'Comment concevoir les interactions d’IA dans les applications SaaS ?',
+        },
+        answer: {
+          en: 'Present AI-generated content as provisional and clearly distinct from human-entered data until confirmed. Always design resilient empty states to handle generation latency gracefully.',
+          es: 'Presenta el contenido generado por IA como provisional y claramente distinguible de los datos humanos hasta su confirmación. Diseña estados vacíos que gestionen bien la latencia.',
+          fr: 'Présentez le contenu généré par l’IA comme provisoire et nettement distinct des données saisies jusqu’à validation. Prévoyez des états vides soignés pour gérer la latence.',
+        },
+      },
+      {
+        question: {
+          en: 'Why is prefers-reduced-motion critical for modern web applications?',
+          es: '¿Por qué es crítico prefers-reduced-motion en aplicaciones web modernas?',
+          fr: 'Pourquoi prefers-reduced-motion est-il crucial dans les applications web modernes ?',
+        },
+        answer: {
+          en: 'Operating systems increasingly enable reduced motion by default for accessibility, and honoring it prevents vestibular triggers while drastically reducing GPU and battery overhead.',
+          es: 'Los sistemas operativos activan la reducción de movimiento por accesibilidad, y respetarla evita malestar vestibular a la vez que reduce consumo de GPU y batería.',
+          fr: 'Les systèmes d’exploitation activent souvent la réduction de mouvement par défaut, et la respecter évite les vertiges tout en allégeant la charge GPU et batterie.',
         },
       },
     ],
@@ -943,6 +1001,26 @@ export const articles: Article[] = [
         'Rien de tout cela n’est une question de goût. Chaque point ci-dessous s’accompagne d’un test concret que vous pouvez faire sur vos propres écrans cet après-midi.',
       ],
     },
+    quickTakeaways: {
+      en: [
+        'Enforce a strict 4–5 font size ramp; visual hierarchy relies on weight and colour rather than 1px size increments.',
+        'Design all interactive states (default, hover, active, focus-visible, and disabled) before handing off components.',
+        'Adopt a mathematical spacing grid (8pt) to eliminate arbitrary margins and visual misalignment.',
+        'Test color contrast against WCAG AA standards (minimum 4.5:1 for body text) across both light and dark modes.',
+      ],
+      es: [
+        'Establece una escala estricta de 4 a 5 tamaños de fuente; la jerarquía visual depende del peso y color, no de saltos de 1px.',
+        'Diseña todos los estados interactivos (defecto, hover, activo, foco visible y deshabilitado) antes del traspaso a desarrollo.',
+        'Adopta una cuadrícula de espaciado matemática (8pt) para eliminar márgenes arbitrarios y desajustes visuales.',
+        'Prueba el contraste de color según los estándares WCAG AA (mínimo 4.5:1 para texto normal) en modo claro y oscuro.',
+      ],
+      fr: [
+        'Adoptez une échelle stricte de 4 à 5 tailles de police ; la hiérarchie visuelle repose sur la graisse et la couleur, pas sur des écarts de 1px.',
+        'Concevez tous les états interactifs (défaut, survol, actif, focus visible et désactivé) avant la transmission aux développeurs.',
+        'Appliquez une grille d’espacement mathématique (8pt) pour éliminer les marges arbitraires et les désalignements.',
+        'Vérifiez le contraste des couleurs selon les normes WCAG AA (minimum 4.5:1 pour le texte courant) en modes clair et sombre.',
+      ],
+    },
     sections: [
       {
         heading: {
@@ -1125,6 +1203,56 @@ export const articles: Article[] = [
             'Les composants personnalisés sont fréquemment livrés avec l’anneau de focus du navigateur supprimé et rien à la place, ce qui rend le produit inutilisable au clavier et invisible pour quiconque navigue sans souris. Concevez un style de focus qui s’accorde au langage visuel au lieu de supprimer celui par défaut.',
             'Ensuite, parcourez vous-même un flux clé à la touche Tab. Vous trouverez la modale qui ne piège pas le focus, le menu déroulant qu’on ne peut pas ouvrir sans un clic, et l’ordre dans lequel les éléments reçoivent le focus sautant partout sur l’écran. Ce sont des correctifs de vingt minutes à la conception et des réécritures après le lancement.',
           ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: {
+          en: 'What is the most common UI design mistake that hurts conversion?',
+          es: '¿Cuál es el error de diseño de interfaz más común que perjudica la conversión?',
+          fr: 'Quelle est l’erreur d’interface la plus courante qui nuit à la conversion ?',
+        },
+        answer: {
+          en: 'Inconsistent visual hierarchy and competing calls-to-action. When primary, secondary, and tertiary actions share similar visual weights or arbitrary font sizes, users experience decision paralysis.',
+          es: 'La jerarquía visual inconsistente y las llamadas a la acción que compiten entre sí. Cuando las acciones primarias, secundarias y terciarias comparten pesos visuales similares, los usuarios experimentan parálisis por decisión.',
+          fr: 'Une hiérarchie visuelle incohérente et des boutons d’action concurrents. Lorsque les actions principales et secondaires partagent des poids visuels similaires, les utilisateurs hésitent et abandonnent.',
+        },
+      },
+      {
+        question: {
+          en: 'How do you fix typography hierarchy in existing web applications?',
+          es: '¿Cómo se corrige la jerarquía tipográfica en aplicaciones web existentes?',
+          fr: 'Comment corriger la hiérarchie typographique dans une application existante ?',
+        },
+        answer: {
+          en: 'Audit existing screens, eliminate single-pixel variations (e.g. 15px vs 16px), and standardize on a compact 4–5 step size scale using font-weight and opacity to establish clear contrast.',
+          es: 'Audita las pantallas existentes, elimina las variaciones de un solo píxel (ej. 15px frente a 16px) y estandariza en una escala compacta de 4 a 5 tamaños usando peso y opacidad para dar contraste.',
+          fr: 'Auditez les écrans existants, éliminez les écarts d’un seul pixel et standardisez sur une échelle compacte de 4 à 5 paliers en utilisant la graisse et l’opacité pour créer du contraste.',
+        },
+      },
+      {
+        question: {
+          en: 'Why is an 8pt spacing grid important for developer handoff?',
+          es: '¿Por qué es importante una cuadrícula de espaciado de 8pt para el traspaso a desarrollo?',
+          fr: 'Pourquoi une grille d’espacement de 8pt est-elle importante pour les développeurs ?',
+        },
+        answer: {
+          en: 'An 8pt grid removes guesswork for frontend developers by mapping directly to design system spacing tokens, preventing random margins and responsive alignment bugs across devices.',
+          es: 'Una cuadrícula de 8pt elimina las suposiciones para los desarrolladores al mapearse directamente con los tokens de espaciado, evitando márgenes aleatorios y errores de alineación.',
+          fr: 'Une grille de 8pt élimine les approximations des développeurs en s’alignant directement sur les tokens d’espacement, évitant ainsi les écarts arbitraires et les bugs d’alignement responsive.',
+        },
+      },
+      {
+        question: {
+          en: 'How can teams catch accessibility and focus issues early?',
+          es: '¿Cómo pueden los equipos detectar problemas de accesibilidad y foco a tiempo?',
+          fr: 'Comment les équipes peuvent-elles détecter tôt les problèmes d’accessibilité et de focus ?',
+        },
+        answer: {
+          en: 'Conduct regular keyboard-only navigation audits (Tab key navigation across all modals, dropdowns, and form fields) and check WCAG AA color contrast (minimum 4.5:1) prior to deployment.',
+          es: 'Realiza auditorías periódicas de navegación exclusiva por teclado (tecla Tab a través de modales, desplegables y formularios) y verifica el contraste WCAG AA (mínimo 4.5:1) antes de desplegar.',
+          fr: 'Effectuez des audits réguliers au clavier seul (touche Tab à travers les modales, menus et formulaires) et vérifiez le contraste WCAG AA (minimum 4.5:1) avant la mise en production.',
         },
       },
     ],

@@ -63,7 +63,7 @@ export function personSchema(): JsonLdNode {
     url: siteUrl,
     image: absolute(site.portrait),
     jobTitle: site.jobTitle,
-    description: `${site.jobTitle} in ${site.location.en}, working on design systems, web UI, mobile app and SaaS product design, and building the front end in React, Next.js, Webflow and Framer.`,
+    description: `UI/UX designer in ${site.location.en}. Designs mobile apps, websites and SaaS dashboards for founders and small teams in Figma, and builds them in Next.js.`,
     email: `mailto:${site.email}`,
     address: postalAddress,
     homeLocation: {
@@ -122,7 +122,7 @@ export function websiteSchema(): JsonLdNode {
     '@id': WEBSITE_ID,
     url: siteUrl,
     name: `${site.name} - ${site.jobTitle}`,
-    description: `Portfolio of ${site.name}, a freelance ${site.jobTitle.toLowerCase()} based in ${site.location.en}.`,
+    description: `Portfolio of ${site.name}, a UI/UX designer for apps and websites based in ${site.location.en}. Email me your project.`,
     inLanguage: 'en',
     publisher: personRef,
     copyrightHolder: personRef,
@@ -151,7 +151,7 @@ export function professionalServiceSchema(): JsonLdNode {
     // Names both pillars because the catalogue below now lists both. A
     // description that says "design studio" over twelve offers, six of which
     // are development, is the site describing a smaller version of itself.
-    description: `Freelance design and front-end development practice of ${site.name}, covering UI/UX design for web, mobile and SaaS, and custom development in React, Next.js, Webflow and Framer. Front end only — no back-end or native app builds.`,
+    description: `UI/UX design practice of ${site.name} for founders and small teams: mobile apps, websites and SaaS dashboards designed in Figma, with optional front-end builds in Next.js.`,
     founder: personRef,
     employee: personRef,
     address: postalAddress,

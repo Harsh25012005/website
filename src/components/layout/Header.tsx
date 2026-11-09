@@ -53,7 +53,7 @@ export function Header({ locale, dictionary }: HeaderProps) {
               gap and face step up with the viewport rather than being fixed at
               the widest comfortable setting. At `md` this is tight but level;
               by `lg` it is back to the original rhythm. `whitespace-nowrap`
-              stops "Get in touch" wrapping inside its pill at the crossover. */}
+              stops the CTA label wrapping inside its pill at the crossover. */}
           <nav className="hidden items-center gap-5 text-[14px] whitespace-nowrap md:flex lg:gap-8 lg:text-[15px]">
             {navigation.map((item) => (
               <UnderlineLink
@@ -73,7 +73,7 @@ export function Header({ locale, dictionary }: HeaderProps) {
                 href={localizedPath(locale, '/contact')}
                 className="inline-flex h-9 items-center rounded-full border border-white bg-white px-4 leading-none text-black transition-[background-color,color,transform] duration-200 hover:bg-transparent hover:text-white active:scale-[0.97]"
               >
-                {dictionary.nav.contact}
+                {dictionary.cta.label}
               </Link>
               <LanguageSwitcher
                 locale={locale}

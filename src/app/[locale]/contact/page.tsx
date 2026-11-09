@@ -5,7 +5,8 @@ import { ContactForm } from '@/components/sections/ContactForm'
 import { serviceSelectOptions } from '@/content/services'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { getDictionary } from '@/content/dictionary'
-import { site } from '@/content/site'
+import { CopyEmailButton } from '@/components/ui/CopyEmailButton'
+import { site, projectMailto } from '@/content/site'
 import { isLocale } from '@/lib/i18n'
 import { buildMetadata } from '@/lib/seo'
 import { graph, breadcrumbSchema, webPageSchema } from '@/lib/schema'
@@ -14,7 +15,7 @@ type PageProps = { params: Promise<{ locale: string }> }
 
 const TITLE = 'Contact: Start a UI/UX Design Project'
 const DESCRIPTION =
-  'Hire Harsh Vaghela for UI/UX, design system, mobile app or SaaS product design. Send a brief with scope and timeline. Replies usually go out within a couple of working days.'
+  'Hire Harsh Vaghela for UI/UX, design system, mobile app or SaaS product design. Send a brief with scope and timeline. Replies within 2 working days.'
 
 export async function generateMetadata({ params }: PageProps) {
   const { locale } = await params
@@ -74,22 +75,30 @@ export default async function ContactPage({ params }: PageProps) {
             </Reveal>
 
             <Reveal delay={0.4}>
-              <a
-                href={`mailto:${site.email}`}
-                className="group mt-10 inline-flex items-center gap-3 font-serif text-[clamp(20px,2.4vw,32px)] leading-none font-light tracking-[-0.02em]"
-              >
-                <span className="text-white">{site.email}</span>
-                <span
-                  aria-hidden
-                  className="text-white transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+              <div className="mt-10 flex flex-wrap items-center gap-x-4 gap-y-4">
+                <a
+                  href={projectMailto}
+                  className="inline-flex h-12 items-center rounded-full border border-white bg-white px-8 text-[15px] leading-none text-black transition-colors duration-200 hover:bg-transparent hover:text-white active:scale-[0.97]"
                 >
-                  ↗
-                </span>
-              </a>
+                  {dictionary.cta.label}
+                </a>
+                <CopyEmailButton
+                  email={site.email}
+                  label={dictionary.cta.copyEmail}
+                  copiedLabel={dictionary.cta.copied}
+                  ariaLabel={dictionary.cta.copyEmailAria}
+                />
+              </div>
+              <p className="mt-4 text-[15px] text-[var(--color-text-muted)]">
+                {site.email}
+              </p>
             </Reveal>
           </div>
 
           <div className="md:col-span-6 md:col-start-7">
+            <p className="mb-8 text-[0.9375rem] text-white">
+              {dictionary.cta.replyTime}
+            </p>
             {/* The select options are built here, on the server, so the whole
                 of `content/services.ts` stays out of the client bundle. */}
             <ContactForm

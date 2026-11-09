@@ -86,7 +86,7 @@ export const site = {
    * entity here, not the OG card — it is one of the inputs to knowledge-panel
    * eligibility, and a logo or generic share image is silently ignored.
    */
-  portrait: '/images/hero-portrait.png',
+  portrait: '/harsh.jpg',
   /** Schema `knowsLanguage`; also what the hero "Languages" fact states. */
   languages: ['English'],
   /**
@@ -128,6 +128,7 @@ export const site = {
    * the entry rather than shipping a root-domain link.
    */
   socials: [
+    { label: 'GitHub', href: 'https://github.com/Harsh25012005' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
     { label: 'Behance', href: 'https://www.behance.net/' },
     { label: 'Dribbble', href: 'https://dribbble.com/' },
@@ -227,3 +228,10 @@ export const navigation = headerLinks.filter((item) => isPublishable(item.key))
 export const footerNavigation = footerLinks.filter((item) =>
   isPublishable(item.key),
 )
+
+/**
+ * The one mailto every "Email me your project" button points at. The subject
+ * and the body skeleton (what / budget / timeline) are fixed on purpose: they
+ * turn a blank draft into a brief, which is what shortens the first reply.
+ */
+export const projectMailto = `mailto:${site.email}?subject=Project%20enquiry&body=What%20I%20need%3A%0ABudget%3A%0ATimeline%3A`

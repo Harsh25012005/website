@@ -1,9 +1,9 @@
 'use client'
 
 import { useMemo, useState, type FormEvent } from 'react'
-import { useRouter } from 'next/navigation'
 import { CustomSelect, type SelectOption } from '@/components/ui/CustomSelect'
-import { localizedPath, type Locale } from '@/lib/i18n'
+import type { Locale } from '@/lib/i18n'
+import { site } from '@/content/site'
 import type { Dictionary } from '@/content/dictionary'
 import { cn } from '@/lib/cn'
 
@@ -14,7 +14,7 @@ export type ServiceOption = {
 }
 
 type ContactFormProps = {
-  locale: Locale
+  locale?: Locale
   dictionary: Dictionary
   /**
    * Built on the server by `serviceSelectOptions()`. Passed in rather than
@@ -49,12 +49,7 @@ const inputClasses =
  * every check — the browser can be bypassed, so the server's copy is the one
  * that matters.
  */
-export function ContactForm({
-  locale,
-  dictionary,
-  serviceOptions,
-}: ContactFormProps) {
-  const router = useRouter()
+export function ContactForm({ dictionary, serviceOptions }: ContactFormProps) {
   const [errors, setErrors] = useState<Errors>({})
   const [status, setStatus] = useState<Status>('idle')
 
@@ -96,12 +91,8 @@ export function ContactForm({
     const name = String(data.get('name') ?? '').trim()
     const email = String(data.get('email') ?? '').trim()
     const message = String(data.get('message') ?? '').trim()
-    const subject = String(data.get('subject') ?? '').trim()
-    // All three optional, and unvalidated on purpose. A phone number has no
-    // format worth enforcing across countries, and rejecting a blank budget or
-    // service would cost the enquiry from someone who has not decided yet.
-    const phone = String(data.get('phone') ?? '').trim()
-    const budget = String(data.get('budget') ?? '').trim()
+    // Optional and unvalidated on purpose: rejecting a blank service would cost
+    // the enquiry from someone who has not decided yet.
     const service = String(data.get('service') ?? '').trim()
 
     const nextErrors: Errors = {}
@@ -127,15 +118,7 @@ export function ContactForm({
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name,
-          email,
-          phone,
-          budget,
-          service,
-          subject,
-          message,
-        }),
+        body: JSON.stringify({ name, email, service, message }),
       })
 
       if (!response.ok) {
@@ -144,11 +127,6 @@ export function ContactForm({
       }
 
       setStatus('sent')
-      // Only navigate once the send is confirmed, so `/thank-you` can state
-      // plainly that the message arrived. A failure keeps the visitor on the
-      // form with their text intact rather than stranding them on a
-      // confirmation page for something that never sent.
-      router.push(localizedPath(locale, '/thank-you'))
     } catch {
       // Offline, DNS failure, request blocked — nothing reached the server.
       setStatus('failed')
@@ -159,7 +137,7 @@ export function ContactForm({
     idle: '',
     sending: dictionary.contact.sending,
     sent: dictionary.contact.success,
-    failed: dictionary.contact.error,
+    failed: null,
   }[status]
 
   return (
@@ -182,28 +160,10 @@ export function ContactForm({
         />
       </div>
 
-      {/* Phone beside subject, then the two selects on their own row. Service
-          and budget are the pair that decide whether an enquiry is worth a
-          call, so they sit together where they read as one question. */}
-      <div className="mt-6 grid gap-y-6 md:grid-cols-2 md:gap-x-10 lg:mt-8 lg:gap-y-8">
-        <Field
-          id="phone"
-          type="tel"
-          label={dictionary.contact.phone}
-          placeholder={dictionary.contact.phonePlaceholder}
-          autoComplete="tel"
-        />
-        <Field
-          id="subject"
-          label={dictionary.contact.subject}
-          placeholder={dictionary.contact.subjectPlaceholder}
-        />
-      </div>
-
       <div className="mt-6 grid gap-y-6 md:grid-cols-2 md:gap-x-10 lg:mt-8 lg:gap-y-8">
         <CustomSelect
           name="service"
-          label={dictionary.contact.service}
+          label={`${dictionary.contact.service} (${dictionary.contact.optional})`}
           placeholder={dictionary.contact.servicePlaceholder}
           options={serviceChoices}
         />
@@ -269,7 +229,19 @@ export function ContactForm({
             status === 'failed' ? 'text-[#ff8b7d]' : 'text-white',
           )}
         >
-          {statusMessage}
+          {status === 'failed' ? (
+            <>
+              {dictionary.contact.error}{' '}
+              <a
+                href={`mailto:${site.email}`}
+                className="underline underline-offset-4"
+              >
+                {site.email}
+              </a>
+            </>
+          ) : (
+            statusMessage
+          )}
         </p>
       </div>
     </form>

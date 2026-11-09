@@ -139,7 +139,7 @@ export default async function TestimonialsPage({ params }: PageProps) {
                     href={localizedPath(locale, '/contact')}
                     className="group relative inline-flex items-center gap-2 pb-1 text-[15px] text-white"
                   >
-                    {dictionary.nav.contact}
+                    {dictionary.cta.label}
                     <span
                       aria-hidden
                       className="transition-transform duration-300 group-hover:translate-x-1"

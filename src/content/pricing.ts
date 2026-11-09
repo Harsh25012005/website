@@ -16,7 +16,7 @@ import type { Faq, PricingPackage } from './types'
  * not the average. They are display strings including the currency symbol, so
  * changing currency is an edit here and nowhere else.
  *
- * Chosen against 1.5+ years of experience, a portfolio that is currently
+ * Chosen against 2+ years of experience, a portfolio that is currently
  * concept-led, and no published testimonials. All four should rise once two or
  * three real client case studies and some quotes are on the site — that is the
  * thing holding them down, not the work.
