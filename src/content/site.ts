@@ -57,7 +57,7 @@ export const site = {
   country: 'India',
   countryCode: 'IN',
   /** LocalBusiness/ProfessionalService `areaServed`, widest-last. */
-  areaServed: ['Ahmedabad', 'Gujarat', 'India'],
+  areaServed: ['Ahmedabad', 'Gujarat', 'India', 'Worldwide'],
   availability:
     'Open to freelance and contract product design work alongside a full-time role',
   /**
@@ -110,7 +110,7 @@ export const site = {
    * tells crawlers the entire site changed on every deploy, which is false and
    * gets the signal discounted wholesale.
    */
-  contentUpdated: '2026-08-11',
+  contentUpdated: '2026-11-16',
   /**
    * ⚠️ PLACEHOLDER URLS — REPLACE BEFORE LAUNCH. ⚠️
    *
