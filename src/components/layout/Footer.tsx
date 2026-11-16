@@ -105,7 +105,7 @@ export function Footer({ locale, dictionary }: FooterProps) {
       </div>
 
       <div className="shell relative z-10 mt-10 w-full md:mt-14">
-        <div className="grid grid-cols-2 gap-10 border-t border-[var(--color-border)] pt-8 text-[15px] md:grid-cols-[1fr_1fr_1.4fr] md:pt-10">
+        <div className="grid grid-cols-2 gap-10 border-t border-[var(--color-border)] pt-8 text-[15px] sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.2fr_1.4fr] md:pt-10">
           <div>
             <p className="mb-5 text-[11px] tracking-[0.18em] text-[var(--color-text-muted)] uppercase">
               {dictionary.footer.menu}
@@ -135,7 +135,43 @@ export function Footer({ locale, dictionary }: FooterProps) {
             </ul>
           </div>
 
-          <div className="col-span-2 md:col-span-1">
+          <div>
+            <p className="mb-5 text-[11px] tracking-[0.18em] text-[var(--color-text-muted)] uppercase">
+              Industries
+            </p>
+            <ul className="flex flex-col items-start gap-3">
+              <li>
+                <InternalLink
+                  href={localizedPath(locale, '/industries/saas-ui-ux-design-india')}
+                >
+                  SaaS Products
+                </InternalLink>
+              </li>
+              <li>
+                <InternalLink
+                  href={localizedPath(locale, '/industries/healthcare-ux-design')}
+                >
+                  Healthcare & Clinics
+                </InternalLink>
+              </li>
+              <li>
+                <InternalLink
+                  href={localizedPath(locale, '/industries/ecommerce-ux-design')}
+                >
+                  eCommerce
+                </InternalLink>
+              </li>
+              <li>
+                <InternalLink
+                  href={localizedPath(locale, '/industries/edtech-ux-design')}
+                >
+                  EdTech & LMS
+                </InternalLink>
+              </li>
+            </ul>
+          </div>
+
+          <div className="col-span-2 lg:col-span-1">
             <p className="mb-5 text-[11px] tracking-[0.18em] text-[var(--color-text-muted)] uppercase">
               {dictionary.footer.sayHello}
             </p>
@@ -145,16 +181,25 @@ export function Footer({ locale, dictionary }: FooterProps) {
             >
               {user}@{domain}
             </a>
-            {/* The city is the link into the local landing page. It is the one
-                place on the site where "Ahmedabad" is already the natural
-                anchor text, so the page gets a sitewide internal link without
-                a nav item reading like a search query. */}
-            <p className="mt-4 text-[var(--color-text-muted)]">
-              {dictionary.footer.availableFor} -{' '}
+            {/* The location links into the local and intent landing pages. */}
+            <p className="mt-4 text-[13px] text-[var(--color-text-muted)]">
+              {dictionary.footer.availableFor} —{' '}
               <InternalLink
                 href={localizedPath(locale, '/ui-ux-designer-in-ahmedabad')}
               >
-                {site.city[locale]}
+                Ahmedabad
+              </InternalLink>
+              {' · '}
+              <InternalLink
+                href={localizedPath(locale, '/freelance-ui-ux-designer-india')}
+              >
+                India
+              </InternalLink>
+              {' · '}
+              <InternalLink
+                href={localizedPath(locale, '/hire-ui-ux-designer-for-startups')}
+              >
+                Startups
               </InternalLink>
             </p>
           </div>

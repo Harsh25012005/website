@@ -5,6 +5,7 @@ import { site } from '@/content/site'
 import { projects } from '@/content/projects'
 import { articles } from '@/content/articles'
 import { services } from '@/content/services'
+import { industries } from '@/content/industries'
 import { pillarOrder, pillarPath } from '@/content/pillars'
 import { legalDocuments } from '@/content/legal'
 import { testimonialsArePublishable } from '@/content/about'
@@ -47,6 +48,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: contentUpdated,
       priority: 0.8,
     },
+    {
+      path: '/freelance-ui-ux-designer-india',
+      lastModified: contentUpdated,
+      priority: 0.8,
+    },
+    {
+      path: '/hire-ui-ux-designer-for-startups',
+      lastModified: contentUpdated,
+      priority: 0.8,
+    },
+    ...industries.map((ind) => ({
+      path: `/industries/${ind.slug}`,
+      lastModified: contentUpdated,
+      priority: 0.8,
+    })),
     ...(testimonialsArePublishable
       ? [{ path: '/testimonials', lastModified: contentUpdated, priority: 0.6 }]
       : []),

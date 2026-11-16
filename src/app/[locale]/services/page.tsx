@@ -5,6 +5,7 @@ import { Reveal } from '@/components/motion/Reveal'
 import { HoverSwapText } from '@/components/ui/HoverSwapText'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { servicesByPillar } from '@/content/services'
+import { industries } from '@/content/industries'
 import { pillars, pillarOrder, pillarPath } from '@/content/pillars'
 import { servicesProcess, servicesFaqs } from '@/content/about'
 import { getDictionary } from '@/content/dictionary'
@@ -232,6 +233,43 @@ export default async function ServicesPage({ params }: PageProps) {
           </section>
         )
       })}
+
+      {/* Industry specializations section linking to all industry landing pages */}
+      <section className="border-t border-[var(--color-border)] px-5 py-16 md:px-10 md:py-20">
+        <div className="shell">
+          <Reveal>
+            <div className="flex flex-col items-start gap-4 md:flex-row md:items-end md:justify-between md:gap-10">
+              <h2 className="max-w-[18ch] font-serif text-[clamp(30px,4vw,52px)] leading-[1.05] font-light tracking-[-0.03em]">
+                Industry specializations
+              </h2>
+              <p className="text-[13px] text-[var(--color-text-muted)]">
+                {industries.length} focus areas
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="mt-10 grid gap-6 border-t border-[var(--color-border)] pt-10 sm:grid-cols-2 lg:grid-cols-4">
+            {industries.map((ind) => (
+              <Reveal key={ind.slug}>
+                <Link
+                  href={localizedPath(locale, `/industries/${ind.slug}`)}
+                  className="group block h-full rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-6 transition-colors hover:border-white"
+                >
+                  <h3 className="font-serif text-[20px] font-light text-white group-hover:underline">
+                    {ind.title[locale]}
+                  </h3>
+                  <p className="mt-3 text-[14px] leading-relaxed text-[var(--color-text-muted)]">
+                    {ind.metaDescription.replace(/\s*Email me your project\.?/, '')}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-[13px] text-white">
+                    Explore industry →
+                  </span>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* The four-step summary, not the full account. `/process` carries the
           six phases, what each one produces and the honest parts; duplicating

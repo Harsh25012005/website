@@ -107,12 +107,12 @@ html[data-preloader-shown] [data-preloader]{display:none}
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${site.name} - ${site.role.en}`,
+    default: `${site.name} | ${site.role.en}`,
     // Every page passes a bare topic ("UI/UX Design Services") and gets the
     // name appended here. A page that needs the name inside its own title —
     // the home page, an article headline — must set `titleIsAbsolute` in
     // `buildMetadata`, or the name lands twice.
-    template: `%s - ${site.name}`,
+    template: `%s | ${site.name}`,
   },
   description:
     'I design mobile apps, websites and SaaS dashboards for founders and small teams. Based in Ahmedabad. Email me your project.',

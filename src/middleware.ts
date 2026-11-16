@@ -20,16 +20,24 @@ function hasSegmentPrefix(pathname: string, segment: string): boolean {
 }
 
 /**
+ * 301 / 308 permanent redirects for renamed service URLs.
+ * Preserves SEO equity from old indexed URLs.
+ */
+const renamedPaths: Record<string, string> = {
+  '/services/ui-ux-audit': '/services/ux-audit',
+  '/services/ux-research-wireframing': '/services/ux-strategy',
+}
+
+/**
  * The app tree is `src/app/[locale]/…`, but public URLs follow this scheme:
  * - English (default): unprefixed — `/work`, `/about`, `/contact`
  * - Spanish:           `/es/work`, `/es/about`, `/es/contact`
  * - French:            `/fr/work`, `/fr/about`, `/fr/contact`
  *
  * Three jobs:
- * 1. Redirect the default locale prefix (`/en/work`) to the canonical root
- *    path. Previously these were passed through untouched, so `/en/work` and
- *    `/work` both returned 200 and every page had a duplicate URL.
- * 2. Redirect retired locale prefixes (`/cs/work`) the same way.
+ * 1. Redirect renamed legacy service slugs to preserve search index equity.
+ * 2. Redirect the default locale prefix (`/en/work`) to the canonical root
+ *    path.
  * 3. Rewrite everything else into the correct `[locale]` segment so the app
  *    tree resolves, while the address bar keeps the public URL.
  *
@@ -38,6 +46,24 @@ function hasSegmentPrefix(pathname: string, segment: string): boolean {
  */
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
+
+  // ── Redirect renamed legacy URLs (unprefixed and with locale prefixes) ──
+  const cleanPath =
+    pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname
+  for (const [from, to] of Object.entries(renamedPaths)) {
+    if (cleanPath === from) {
+      const url = request.nextUrl.clone()
+      url.pathname = to
+      return NextResponse.redirect(url, PERMANENT_REDIRECT)
+    }
+    for (const locale of locales) {
+      if (cleanPath === `/${locale}${from}`) {
+        const url = request.nextUrl.clone()
+        url.pathname = locale === defaultLocale ? to : `/${locale}${to}`
+        return NextResponse.redirect(url, PERMANENT_REDIRECT)
+      }
+    }
+  }
 
   // ── Redirect default-locale prefix and retired locales ──────────────────
   for (const prefix of [defaultLocale, ...retiredLocales]) {

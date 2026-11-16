@@ -34,6 +34,7 @@ export async function generateMetadata({ params }: PageProps) {
   return buildMetadata({
     locale,
     path: `/services/${slug}`,
+    titleIsAbsolute: true,
     title: service.metaTitle,
     description: service.metaDescription,
     imageAlt: `${service.title[locale]} by Harsh Vaghela`,

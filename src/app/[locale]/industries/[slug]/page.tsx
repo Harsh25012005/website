@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: PageProps) {
   return buildMetadata({
     locale,
     path: `/industries/${slug}`,
+    titleIsAbsolute: true,
     title: industry.metaTitle,
     description: industry.metaDescription,
     imageAlt: `${industry.title[locale]} by Harsh Vaghela`,
