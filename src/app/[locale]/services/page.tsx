@@ -28,7 +28,7 @@ type PageProps = { params: Promise<{ locale: string }> }
  */
 const TITLE = 'Design and Development Services'
 const DESCRIPTION =
-  'Two halves of one practice: UI/UX design in Figma for web, mobile and SaaS, and custom front-end development in React, Next.js, Webflow and Framer.'
+  'Two halves of one practice: UI/UX design for web, mobile, SaaS, and custom front-end development in Next.js. Email me your project to get started.'
 
 export async function generateMetadata({ params }: PageProps) {
   const { locale } = await params

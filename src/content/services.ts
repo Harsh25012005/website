@@ -61,7 +61,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Web Design Services & UI Design | Harsh Vaghela',
     metaDescription:
-      'Freelance web design services in Figma. I create responsive website UI design and landing page design built on structured design tokens. Email me your project.',
+      'Freelance web design services in Figma. I build responsive website UI and landing page designs with clean design tokens. Email me your project.',
     keywords: [
       'web UI design services',
       'website UI designer',
@@ -191,7 +191,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Design System Services in Figma | Harsh Vaghela',
     metaDescription:
-      'Figma design system design: component libraries with variants, colour, type and spacing tokens, and usage documentation that keeps a product team shipping consistent UI.',
+      'Figma design system services: component libraries with variants, design tokens, and clear documentation for product teams. Email me your project.',
     keywords: [
       'design system services',
       'Figma design system',
@@ -327,9 +327,9 @@ export const services: Service[] = [
         'Bibliothèque de composants avec états, cas limites et assets d\'icônes',
       ],
     },
-    metaTitle: 'Mobile App UI/UX Design Services for iOS & Android',
+    metaTitle: 'Mobile App UI/UX Design Services | Harsh Vaghela',
     metaDescription:
-      'Freelance mobile app UI/UX design in Figma: iOS and Android screens, native navigation patterns, interactive prototypes and complete component libraries.',
+      'Freelance mobile app UI/UX design in Figma: iOS and Android screens, native navigation patterns, and design systems. Email me your project to start.',
     keywords: [
       'mobile app design services',
       'iOS app designer',
@@ -459,7 +459,7 @@ export const services: Service[] = [
     },
     metaTitle: 'SaaS Product Design & UI/UX Services | Harsh Vaghela',
     metaDescription:
-      'Freelance SaaS product design: dashboard UI, data tables, complex workflow design and complete component systems for B2B and B2C web applications.',
+      'Freelance SaaS product design: dashboard UI, complex workflows, and scalable design systems for B2B web applications. Email me your project to start.',
     keywords: [
       'SaaS product design',
       'dashboard UI design',
@@ -725,7 +725,7 @@ export const services: Service[] = [
     },
     metaTitle: 'UX Audit & Usability Review Service | Harsh Vaghela',
     metaDescription:
-      'Actionable UX audit and usability review service for web and SaaS apps. Spot friction points with an annotated, prioritized fix list. Email me your project.',
+      'Actionable UX audit and usability review service for web and SaaS apps. Spot friction points with an annotated, prioritized list. Email me your project.',
     keywords: [
       'UI UX audit',
       'usability review service',
@@ -859,7 +859,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Dashboard UX Design & Admin Panel UI | Harsh Vaghela',
     metaDescription:
-      'Specialized dashboard UX design and admin panel UI for data-heavy apps. I turn complex data into clean, scannable interfaces in Figma. Email me your project.',
+      'Specialized dashboard UX design and admin panel UI for data-heavy apps. Clean, scannable interface design in Figma. Email me your project to get started.',
     keywords: [
       'dashboard UX design',
       'admin panel UI',
@@ -1056,7 +1056,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Conversion-Focused UI Design Services | Harsh Vaghela',
     metaDescription:
-      'Conversion-focused UI design and landing page optimization in Figma. I reduce signup friction to turn casual traffic into paying users. Email me your project.',
+      'Conversion-focused UI design and landing page optimization in Figma. Reduce signup friction to turn visitors into customers. Email me your project.',
     keywords: [
       'conversion-focused UI design',
       'landing page optimization',
@@ -1451,7 +1451,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Custom Web Development & Next.js Builds | Harsh Vaghela',
     metaDescription:
-      'Custom website and web app development in React, Next.js and Tailwind CSS: fast, accessible, responsive front ends delivered as readable source code in your own repository.',
+      'Custom web development in React, Next.js, and Tailwind CSS. Clean, responsive code delivered directly to your git repository. Email me your project.',
     keywords: [
       'custom web development',
       'React development services',
@@ -1581,7 +1581,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Figma to React & Next.js Development | Harsh Vaghela',
     metaDescription:
-      'Design-to-code front-end builds: your Figma file turned into responsive React, Next.js and Tailwind CSS components, QA-tested across browsers, matching the design.',
+      'Figma to React and Next.js development. Pixel-perfect, accessible, and responsive components delivered in your git repository. Email me your project.',
     keywords: [
       'Figma to React',
       'Figma to Next.js',
@@ -1718,7 +1718,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Landing Page Design and Development | Harsh Vaghela',
     metaDescription:
-      'A single high-intent landing page designed and built end to end: Figma design, fast responsive build in Next.js, Webflow or Framer, and analytics tracking.',
+      'High-intent landing page design and development end-to-end: Figma design, fast Next.js or Webflow build, and analytics tracking. Email me your project.',
     keywords: [
       'landing page design and build',
       'landing page designer',
@@ -1855,7 +1855,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Website Redesign Services: UI & Rebuild | Harsh Vaghela',
     metaDescription:
-      'Full website redesign services: modern Figma UI design, fast responsive front-end rebuild in Next.js or Webflow, and SEO migration protection.',
+      'Full website redesign services: modern Figma UI design, fast responsive front-end rebuild in Next.js, and SEO protection. Email me your project.',
     keywords: [
       'website redesign service',
       'redesign company website',
@@ -1996,7 +1996,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Webflow Development Services: Custom CMS | Harsh Vaghela',
     metaDescription:
-      'Freelance Webflow developer: custom websites built to Client-First standards, structured CMS collections, responsive design and smooth interactions.',
+      'Freelance Webflow developer: custom websites built to Client-First standards, structured CMS collections, and responsive UI. Email me your project.',
     keywords: [
       'Webflow development services',
       'freelance Webflow developer',
@@ -2137,7 +2137,7 @@ export const services: Service[] = [
     },
     metaTitle: 'Framer Website Development Services | Harsh Vaghela',
     metaDescription:
-      'Freelance Framer developer: fast marketing sites, interactive landing pages, fluid scroll animations and complete Framer CMS setup.',
+      'Freelance Framer developer: fast marketing sites, interactive landing pages, fluid scroll animations, and full CMS setup. Email me your project.',
     keywords: [
       'Framer development services',
       'freelance Framer developer',

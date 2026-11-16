@@ -38,10 +38,9 @@ export async function generateMetadata({ params }: PageProps) {
     keywords: [
       'UI/UX designer',
       'product designer',
-      'freelance UI UX designer India',
-      'design systems designer',
+      'freelance UI/UX designer India',
+      'Figma to Next.js',
       'SaaS product design',
-      'Figma to React',
     ],
   })
 }

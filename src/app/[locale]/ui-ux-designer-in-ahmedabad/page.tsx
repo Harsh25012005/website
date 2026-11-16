@@ -25,9 +25,9 @@ const PATH = '/ui-ux-designer-in-ahmedabad'
 // search looks like. Everywhere else on the site the topic leads and the city
 // is incidental; here it is the other way round, and this is the only page on
 // which that is true.
-const TITLE = 'UI/UX Designer in Ahmedabad, Gujarat'
+const TITLE = 'UI/UX Designer in Ahmedabad, Gujarat | Harsh Vaghela'
 const DESCRIPTION =
-  'Freelance UI/UX and product designer in Ahmedabad, Gujarat. Web UI, design systems, mobile app and SaaS design for local businesses, agencies and remote clients.'
+  'Freelance UI/UX designer in Ahmedabad, Gujarat. I design mobile apps, web UI, and SaaS dashboards with optional in-person kickoff. Email me your project.'
 
 export async function generateMetadata({ params }: PageProps) {
   const { locale } = await params
@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: PageProps) {
   return buildMetadata({
     locale,
     path: PATH,
+    titleIsAbsolute: true,
     title: TITLE,
     description: DESCRIPTION,
     imageAlt: `${site.name}, UI/UX designer in Ahmedabad`,

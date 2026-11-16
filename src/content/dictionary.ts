@@ -101,10 +101,10 @@ const dictionaries = {
       copyEmailAria: 'Copy email address design.harsh25@gmail.com to clipboard',
     },
     home: {
-      title: 'Harsh Vaghela — UI/UX Designer for Apps & Websites',
+      title: 'UI/UX Designer & Product Developer | Harsh Vaghela',
       description:
-        'I design mobile apps, websites and SaaS dashboards for founders and small teams. Based in Ahmedabad. Email me your project.',
-      ogImageAlt: 'Harsh Vaghela, UI/UX designer for apps and websites',
+        'Freelance UI/UX designer and product developer in India. I design mobile apps, SaaS dashboards, and build them in Figma to Next.js. Email me your project.',
+      ogImageAlt: 'Harsh Vaghela, UI/UX designer and product developer',
     },
     contact: {
       name: 'Name',
@@ -307,10 +307,10 @@ const dictionaries = {
         'Copiar la dirección design.harsh25@gmail.com al portapapeles',
     },
     home: {
-      title: 'Harsh Vaghela — Diseñador UI/UX para apps y sitios web',
+      title: 'Diseñador UI/UX y Desarrollador Front-End | Harsh Vaghela',
       description:
-        'Diseño apps móviles, sitios web y dashboards SaaS para fundadores y equipos pequeños. Desde Ahmedabad. Envíame tu proyecto por email.',
-      ogImageAlt: 'Harsh Vaghela, diseñador UI/UX para apps y sitios web',
+        'Diseñador UI/UX freelance y desarrollador en India. Diseño apps móviles, paneles SaaS y los construyo con Figma y Next.js. Envíame tu proyecto.',
+      ogImageAlt: 'Harsh Vaghela, diseñador UI/UX y desarrollador de producto',
     },
     contact: {
       name: 'Nombre',
@@ -515,10 +515,10 @@ const dictionaries = {
         'Copier l’adresse design.harsh25@gmail.com dans le presse-papiers',
     },
     home: {
-      title: 'Harsh Vaghela — Designer UI/UX pour apps et sites web',
+      title: 'Designer UI/UX & Développeur Front-End | Harsh Vaghela',
       description:
-        'Je conçois des apps mobiles, des sites web et des dashboards SaaS pour les fondateurs et les petites équipes. Basé à Ahmedabad. Envoyez-moi votre projet par email.',
-      ogImageAlt: 'Harsh Vaghela, designer UI/UX pour apps et sites web',
+        'Designer UI/UX indépendant et développeur en Inde. Je conçois des apps mobiles, tableaux SaaS et les intègre en Next.js. Envoyez-moi votre projet.',
+      ogImageAlt: 'Harsh Vaghela, designer UI/UX et développeur produit',
     },
     contact: {
       name: 'Nom',

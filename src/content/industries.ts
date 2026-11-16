@@ -384,7 +384,7 @@ export const industries: IndustryPage[] = [
     }),
     metaTitle: 'eCommerce UX Design & Checkout Flow | Harsh Vaghela',
     metaDescription:
-      'Conversion-driven eCommerce UX design for web and mobile stores. I design clear navigation, catalog browsing, and seamless checkouts. Email me your project.',
+      'Conversion-driven eCommerce UX design for web and mobile stores. I design clear navigation, catalog browsing, and seamless checkout. Email me your project.',
     keywords: [
       'ecommerce UX design',
       'checkout UX optimization',
