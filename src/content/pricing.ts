@@ -62,7 +62,7 @@ export const pricingPackages: PricingPackage[] = [
         'Developer-ready file with spacing, type and colour documented',
       ],
     },
-    services: ['web-ui-design'],
+    services: ['web-ui-design', 'ui-design-for-conversion'],
   },
   {
     slug: 'product-design',
@@ -105,7 +105,9 @@ export const pricingPackages: PricingPackage[] = [
     services: [
       'saas-product-design',
       'mobile-app-design',
-      'ux-research-wireframing',
+      'ux-strategy',
+      'dashboard-ux-design',
+      'ai-product-ux-design',
     ],
   },
   {
@@ -154,6 +156,7 @@ export const pricingPackages: PricingPackage[] = [
       'figma-to-react',
       'webflow-development',
       'framer-development',
+      'mvp-development',
     ],
   },
   {
@@ -203,6 +206,7 @@ export const pricingPackages: PricingPackage[] = [
       'design-systems',
       'landing-page-development',
       'website-redesign',
+      'mvp-development',
     ],
   },
 ]
@@ -233,9 +237,9 @@ export const budgetBands = [
  * arrays above, so a service page can show what it costs without either file
  * hand-maintaining a second mapping that drifts from the first.
  *
- * Returns an empty array for `ui-ux-audit` on purpose:
+ * Returns an empty array for `ux-audit` on purpose:
  *
- *   - `ui-ux-audit` is scoped against the size of the thing being audited,
+ *   - `ux-audit` is scoped against the size of the thing being audited,
  *     not against a package.
  *
  * That page renders an honest "quoted per project" line instead of being

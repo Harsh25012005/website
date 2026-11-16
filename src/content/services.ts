@@ -59,9 +59,9 @@ export const services: Service[] = [
         'Structure typographique, espacements et composants prêts pour l\'intégration',
       ],
     },
-    metaTitle: 'Web UI Design Services for Websites & Web Apps',
+    metaTitle: 'Web Design Services & UI Design | Harsh Vaghela',
     metaDescription:
-      'Freelance web UI design in Figma: landing pages, marketing sites and web app screens built on a real grid and type scale, responsive from desktop to mobile.',
+      'Freelance web design services in Figma. I create responsive website UI design and landing page design built on structured design tokens. Email me your project.',
     keywords: [
       'web UI design services',
       'website UI designer',
@@ -71,7 +71,7 @@ export const services: Service[] = [
       'responsive website design',
     ],
     heading: {
-      en: 'Web UI design that holds up on every screen size',
+      en: 'Web design services for responsive sites and web apps',
       es: 'Diseño UI web que se mantiene impecable en cualquier pantalla',
       fr: 'Un design UI web qui tient la route sur toutes les tailles d\'écran',
     },
@@ -189,7 +189,7 @@ export const services: Service[] = [
         'Guides d\'utilisation pour que les nouveaux écrans restent alignés sur le système',
       ],
     },
-    metaTitle: 'Design System Services in Figma',
+    metaTitle: 'Design System Services in Figma | Harsh Vaghela',
     metaDescription:
       'Figma design system design: component libraries with variants, colour, type and spacing tokens, and usage documentation that keeps a product team shipping consistent UI.',
     keywords: [
@@ -457,7 +457,7 @@ export const services: Service[] = [
         'États vides, de chargement, d\'erreur et de succès pour chaque vue',
       ],
     },
-    metaTitle: 'SaaS UI/UX Design Services for Web Applications',
+    metaTitle: 'SaaS Product Design & UI/UX Services | Harsh Vaghela',
     metaDescription:
       'Freelance SaaS product design: dashboard UI, data tables, complex workflow design and complete component systems for B2B and B2C web applications.',
     keywords: [
@@ -560,10 +560,10 @@ export const services: Service[] = [
     relatedProjects: ['zenith', 'stayease'],
   },
   {
-    slug: 'ux-research-wireframing',
+    slug: 'ux-strategy',
     pillar: 'design',
     number: '05',
-    title: { en: 'UX research & wireframing', es: 'Investigación UX y wireframing', fr: 'Recherche UX & wireframing' },
+    title: { en: 'UX strategy & wireframing', es: 'Estrategia UX y wireframing', fr: 'Stratégie UX & wireframing' },
     description: {
       en: 'User flows, wireframes and prototypes that test structure and validate the idea in Figma before anyone writes a line of production code.',
       es: 'Flujos de usuario, wireframes y prototipos para evaluar la estructura y validar la idea en Figma antes de escribir una sola línea de código.',
@@ -586,9 +586,9 @@ export const services: Service[] = [
         'Prototypes cliquables pour recueillir les retours d\'utilisateurs et de parties prenantes',
       ],
     },
-    metaTitle: 'UX Research, Wireframing & Prototyping',
+    metaTitle: 'UX Strategy, User Research & Wireframes | Harsh Vaghela',
     metaDescription:
-      'User flows, low-fidelity wireframes and clickable prototypes that test whether the structure works, before visual design starts and long before anything is built.',
+      'Practical UX strategy, user research, user flows, and wireframing in Figma to validate product architecture before coding starts. Email me your project.',
     keywords: [
       'UX research services',
       'wireframing services',
@@ -598,7 +598,7 @@ export const services: Service[] = [
       'information architecture',
     ],
     heading: {
-      en: 'Wireframes and prototypes that answer the question before the build does',
+      en: 'UX strategy and wireframing to validate product structure',
       es: 'Wireframes y prototipos que resuelven dudas antes de iniciar el desarrollo',
       fr: 'Des wireframes et prototypes qui valident les choix avant le développement',
     },
@@ -697,10 +697,10 @@ export const services: Service[] = [
     relatedProjects: ['cleaning-services-app', 'crave'],
   },
   {
-    slug: 'ui-ux-audit',
+    slug: 'ux-audit',
     pillar: 'design',
     number: '06',
-    title: { en: 'UI/UX audit', es: 'Auditoría UI/UX', fr: 'Audit UI/UX' },
+    title: { en: 'UX audit & usability review', es: 'Auditoría UX y revisión de usabilidad', fr: 'Audit UX & revue d\'utilisabilité' },
     description: {
       en: 'A structured review of the product you already have: where people hesitate, what is causing it, and a prioritised fix list you can act on without a full redesign.',
       es: 'Revisión estructurada de tu producto actual: puntos de fricción, causas subyacentes y una lista priorizada de mejoras aplicables sin rehacer todo el diseño.',
@@ -723,9 +723,9 @@ export const services: Service[] = [
         'Plan d\'action priorisé, classé selon le ratio impact / effort',
       ],
     },
-    metaTitle: 'UI/UX Audit and Usability Review',
+    metaTitle: 'UX Audit & Usability Review Service | Harsh Vaghela',
     metaDescription:
-      'A structured UI/UX audit of your website or product: heuristic review of the real flows, annotated findings, and a prioritised fix list you can act on without a redesign.',
+      'Actionable UX audit and usability review service for web and SaaS apps. Spot friction points with an annotated, prioritized fix list. Email me your project.',
     keywords: [
       'UI UX audit',
       'usability review service',
@@ -735,7 +735,7 @@ export const services: Service[] = [
       'UX audit for SaaS',
     ],
     heading: {
-      en: 'A UI/UX audit that ends in a fix list, not a slide deck',
+      en: 'UX audit and usability review service that uncovers drop-off',
       es: 'Una auditoría UI/UX que concluye en un plan de acción, no en diapositivas teóricas',
       fr: 'Un audit UI/UX qui aboutit à une feuille de route concrète, pas à une présentation théorique',
     },
@@ -831,6 +831,597 @@ export const services: Service[] = [
     },
   },
   {
+    slug: 'dashboard-ux-design',
+    pillar: 'design',
+    number: '07',
+    title: { en: 'Dashboard UX design', es: 'Diseño UX de dashboards', fr: 'Design UX de tableaux de bord' },
+    description: {
+      en: 'Specialized dashboard UX design for data-heavy platforms, admin panels and SaaS tools, engineered for scannability and fast operational decisions.',
+      es: 'Diseño UX especializado en dashboards, paneles de administración y plataformas de datos densos, pensado para una toma de decisiones rápida.',
+      fr: 'Design UX spécialisé pour tableaux de bord, consoles d’administration et outils SaaS denses, optimisé pour une prise de décision rapide.',
+    },
+    deliverables: {
+      en: [
+        'Information architecture for complex metrics, KPI cards, and navigation',
+        'Custom data table components with sorting, multi-filters, and inline actions',
+        'Design states for empty data, initial loading skeletons, and role permissions',
+      ],
+      es: [
+        'Arquitectura de información para métricas complejas, tarjetas KPI y navegación',
+        'Componentes de tablas de datos personalizadas con ordenación, filtros y acciones',
+        'Estados de diseño para datos vacíos, esqueletos de carga y permisos por rol',
+      ],
+      fr: [
+        'Architecture de l’information pour métriques complexes, indicateurs clés et navigation',
+        'Composants de tables de données sur mesure avec tri, filtres et actions en ligne',
+        'Gestion des états : données vides, squelettes de chargement et droits d’accès',
+      ],
+    },
+    metaTitle: 'Dashboard UX Design & Admin Panel UI | Harsh Vaghela',
+    metaDescription:
+      'Specialized dashboard UX design and admin panel UI for data-heavy apps. I turn complex data into clean, scannable interfaces in Figma. Email me your project.',
+    keywords: [
+      'dashboard UX design',
+      'admin panel UI',
+      'data-heavy UI',
+      'analytics dashboard design',
+      'B2B dashboard designer',
+    ],
+    heading: {
+      en: 'Dashboard UX design for complex data and admin panels',
+      es: 'Diseño UX de dashboards para datos complejos y paneles de control',
+      fr: 'Design UX de tableaux de bord pour données complexes et consoles admin',
+    },
+    intro: {
+      en: 'Dense data does not have to feel overwhelming. I design custom dashboards, administrative panels, and analytics interfaces in Figma that turn raw operational data into intuitive, glanceable control centers.',
+      es: 'Los datos densos no tienen por qué abrumar. Diseño paneles de control, cuadros de mando y consolas de analítica en Figma que convierten datos complejos en centros de mando claros.',
+      fr: 'Les données denses ne doivent pas être source de confusion. Je conçois des tableaux de bord, consoles d’administration et interfaces d’analytique intuitifs dans Figma.',
+    },
+    sections: [
+      {
+        heading: {
+          en: 'Organizing dense information without cognitive overload',
+          es: 'Organización de datos densos sin sobrecarga cognitiva',
+          fr: 'Organiser l’information dense sans surcharge cognitive',
+        },
+        paragraphs: {
+          en: [
+            'The core risk in dashboard design is dumping too much unprioritized data onto a single screen. When everything looks critical, nothing gets acted upon.',
+            'I establish clear visual hierarchy: primary performance metrics sit above the fold with trend indicators, while secondary details live behind purposeful drill-downs, tabs, and collapsible drawers.',
+          ],
+          es: [
+            'El mayor riesgo en un dashboard es saturar la pantalla con métricas sin jerarquía. Cuando todo parece urgente, nada se atiende con claridad.',
+            'Establezco jerarquías nítidas: los indicadores clave quedan arriba con tendencias, y los detalles secundarios se consultan mediante pestañas y paneles laterales.',
+          ],
+          fr: [
+            'Le risque principal dans un tableau de bord est d’accumuler des données sans hiérarchie. Lorsque tout paraît prioritaire, plus rien n’est exploitable.',
+            'J’instaure une hiérarchie visuelle claire : indicateurs clés en haut avec tendances, et détails secondaires accessibles via onglets et volets rétractables.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Modular data tables, filtering drawers, and states',
+          es: 'Tablas modulares, filtros avanzados y estados de interfaz',
+          fr: 'Tables modulaires, filtres avancés et gestion des états',
+        },
+        paragraphs: {
+          en: [
+            'Real-world business tools live and die by their data tables. I design custom table systems with pinned header rows, column reordering, multi-condition filtering chips, and batch bulk actions.',
+            'Equally important, I design every screen state upfront: initial loading skeletons that prevent layout shift, zero-data empty states with clear setup guidance, and contextual error notices.',
+          ],
+          es: [
+            'Las herramientas de gestión dependen de sus tablas. Diseño sistemas de tablas con cabeceras fijas, ordenación, filtros múltiples y acciones por lotes.',
+            'Diseño todos los estados de antemano: esqueletos de carga que evitan saltos visuales, pantallas vacías explicativas y mensajes de error contextuales.',
+          ],
+          fr: [
+            'Les outils métier reposent sur leurs tables de données. Je conçois des tables sur mesure avec en-têtes figés, tri, filtres combinés et actions groupées.',
+            'Je prévois chaque état dès le départ : squelettes de chargement évitant les décalages, états vides guidés et messages d’erreur contextualisés.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Role-based permissions and responsive viewports',
+          es: 'Permisos basados en roles y adaptación responsive',
+          fr: 'Permissions par rôle et adaptabilité multi-écrans',
+        },
+        paragraphs: {
+          en: [
+            'A company dashboard rarely serves just one persona. A company executive needs high-level executive summaries, whereas an operations team member requires dense line-item editing.',
+            'I map role-based interfaces so each tier sees exactly what they need without cluttered dead-ends. Layouts are designed to adapt fluidly from ultra-wide monitors down to tablet views.',
+          ],
+          es: [
+            'Un panel de empresa atiende a distintos perfiles: los directivos necesitan resúmenes de rendimiento y los operadores requieren edición línea por línea.',
+            'Diseño pantallas modulares según los permisos del usuario y garantizo que se visualicen con nitidez tanto en monitores de alta resolución como en tabletas.',
+          ],
+          fr: [
+            'Un tableau de bord sert plusieurs profils : la direction exige des synthèses globales tandis que les équipes opérationnelles ont besoin d’éditer ligne à ligne.',
+            'Je structure les écrans en fonction des droits de chaque profil et veille à leur parfaite lisibilité du grand écran à la tablette.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Design process and handoff tokens',
+          es: 'Proceso de diseño y entrega de tokens',
+          fr: 'Processus de design et livraison des tokens',
+        },
+        paragraphs: {
+          en: [
+            'My dashboard design process runs in four structured phases: requirements and metric mapping, interactive wireframes of complex task paths, high-fidelity UI with tokenized colors and type scales in Figma, and complete developer handoff.',
+            'All components are built using semantic design tokens, making it straightforward for your engineers to implement dark mode or align with existing component libraries.',
+          ],
+          es: [
+            'Mi proceso avanza en cuatro etapas: mapeo de métricas, wireframes interactivos, diseño visual en Figma con tokens y entrega detallada.',
+            'Todos los componentes emplean tokens semánticos para facilitar la implementación del modo oscuro y la sincronización con el código.',
+          ],
+          fr: [
+            'Mon approche se déroule en quatre temps : cadrage des métriques, wireframes interactifs, design haute fidélité dans Figma et livraison technique.',
+            'Tous les composants utilisent des tokens sémantiques pour faciliter l’intégration du mode sombre et l’alignement avec le code.',
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: {
+          en: 'What types of dashboards do you design?',
+          es: '¿Qué tipo de dashboards diseñas?',
+          fr: 'Quels types de tableaux de bord concevez-vous ?',
+        },
+        answer: {
+          en: 'I design B2B SaaS dashboards, fintech transaction consoles, CRM back-offices, and operational monitoring interfaces across web applications.',
+          es: 'Diseño paneles para B2B SaaS, plataformas fintech, herramientas de analítica y consolas de administración para aplicaciones web.',
+          fr: 'Je conçois des tableaux de bord B2B SaaS, des consoles fintech, des interfaces d’analytique et des outils d’administration web.',
+        },
+      },
+      {
+        question: {
+          en: 'How do you handle empty, error, and loading states?',
+          es: '¿Cómo manejas los estados vacíos, de error y de carga?',
+          fr: 'Comment gérez-vous les états vides, d’erreur et de chargement ?',
+        },
+        answer: {
+          en: 'Every dashboard includes custom skeleton loaders matching the exact dimensions of final charts and tables, along with helpful empty states that guide the user to their first action.',
+          es: 'Cada pantalla incluye esqueletos de carga a medida para evitar saltos de diseño y pantallas vacías útiles que invitan al usuario a crear datos.',
+          fr: 'Chaque écran intègre des squelettes de chargement aux dimensions exactes des tables et des états vides guidant l’utilisateur vers sa première action.',
+        },
+      },
+      {
+        question: {
+          en: 'Can you design for complex permission levels and roles?',
+          es: '¿Puedes diseñar para distintos niveles de permisos y roles?',
+          fr: 'Pouvez-vous concevoir pour différents niveaux de droits et rôles ?',
+        },
+        answer: {
+          en: 'Yes. I map interface states for admin, manager, and read-only viewer roles so features gracefully hide or show contextual upgrade triggers based on permissions.',
+          es: 'Sí. Defino pantallas específicas para administradores, gestores y usuarios de solo lectura, ocultando opciones o mostrando avisos contextuales.',
+          fr: 'Oui. Je prévois les vues adaptées aux administrateurs, managers ou lecteurs seuls, en masquant les fonctions non autorisées avec clarté.',
+        },
+      },
+      {
+        question: {
+          en: 'Do you supply design tokens for front-end developers?',
+          es: '¿Entregas tokens de diseño para los desarrolladores front-end?',
+          fr: 'Fournissez-vous des tokens de design pour les développeurs ?',
+        },
+        answer: {
+          en: 'Yes. All spacing, typography, borders, and colors are defined using Figma variables that map directly into CSS or Tailwind CSS configuration files.',
+          es: 'Sí. Todos los espaciados, tipografías y colores se definen con variables de Figma que corresponden directamente con clases de Tailwind CSS.',
+          fr: 'Oui. Tous les espacements, polices et couleurs sont configurés avec des variables Figma s’alignant directement sur Tailwind CSS.',
+        },
+      },
+      {
+        question: {
+          en: 'Can you code the dashboard in Next.js and Tailwind?',
+          es: '¿Puedes maquetar el dashboard en Next.js y Tailwind?',
+          fr: 'Pouvez-vous intégrer le tableau de bord en Next.js et Tailwind ?',
+        },
+        answer: {
+          en: 'Yes. I can build the front end in Next.js, React, and Tailwind CSS, providing clean, responsive JSX components ready to integrate with your backend APIs.',
+          es: 'Sí. Puedo desarrollar el front-end en Next.js y Tailwind CSS, entregando componentes limpios listos para conectar con vuestro back-end.',
+          fr: 'Oui. Je peux réaliser l’intégration front-end en Next.js et Tailwind CSS avec des composants propres prêts pour vos API.',
+        },
+      },
+    ],
+    relatedProjects: ['zenith', 'expenza'],
+  },
+  {
+    slug: 'ui-design-for-conversion',
+    pillar: 'design',
+    number: '08',
+    title: { en: 'UI design for conversion', es: 'Diseño UI para conversión', fr: 'Design UI pour la conversion' },
+    description: {
+      en: 'Conversion-focused UI design and landing page optimization that clarifies your value proposition, removes form friction, and turns visitors into customers.',
+      es: 'Diseño UI centrado en conversión y optimización de landing pages para aclarar la propuesta de valor y convertir visitas en clientes.',
+      fr: 'Design UI orienté conversion et optimisation de landing pages pour clarifier votre proposition de valeur et transformer les visiteurs en clients.',
+    },
+    deliverables: {
+      en: [
+        'High-converting hero section layouts and visual hierarchy in Figma',
+        'Optimized pricing tiers, feature comparison tables, and FAQ modules',
+        'Streamlined lead capture forms and conversion-tested micro-copy',
+      ],
+      es: [
+        'Estructura visual de alto impacto para secciones de cabecera en Figma',
+        'Tablas de precios optimizadas, comparativas de funciones y módulos FAQ',
+        'Formularios de captación sin fricciones y microcopia orientada a la acción',
+      ],
+      fr: [
+        'Mises en page percutantes au-dessus de la ligne de flottaison dans Figma',
+        'Grilles tarifaires optimisées, comparatifs de fonctionnalités et modules FAQ',
+        'Formulaires de conversion épurés et micro-textes incitatifs',
+      ],
+    },
+    metaTitle: 'Conversion-Focused UI Design Services | Harsh Vaghela',
+    metaDescription:
+      'Conversion-focused UI design and landing page optimization in Figma. I reduce signup friction to turn casual traffic into paying users. Email me your project.',
+    keywords: [
+      'conversion-focused UI design',
+      'landing page optimization',
+      'CRO UI design',
+      'conversion UX',
+      'landing page designer',
+    ],
+    heading: {
+      en: 'Conversion-focused UI design that turns visitors into users',
+      es: 'Diseño UI enfocado en conversión que transforma visitas en usuarios',
+      fr: 'Design UI axé sur la conversion pour transformer les visiteurs en clients',
+    },
+    intro: {
+      en: 'A beautiful landing page that fails to convert is an expensive vanity project. I design landing pages and product funnels engineered to guide attention, answer objections, and compel action without deceptive patterns.',
+      es: 'Una web atractiva que no convierte es un gasto inútil. Diseño landing pages y embudos pensados para dirigir la atención, resolver dudas y motivar la compra de forma honesta.',
+      fr: 'Une page séduisante qui ne convertit pas est inutile. Je conçois des landing pages et parcours d’achat conçus pour capter l’attention et lever les hésitations sans artifice trompeur.',
+    },
+    sections: [
+      {
+        heading: {
+          en: 'Eliminating friction across the conversion funnel',
+          es: 'Eliminación de fricción en el embudo de conversión',
+          fr: 'Supprimer les frictions tout au long du tunnel de conversion',
+        },
+        paragraphs: {
+          en: [
+            'Most drop-offs happen because of tiny micro-frictions: unclear button labels, unexpected form requirements, or ambiguous pricing plans that make prospective buyers hesitate.',
+            'I review every step of your conversion pathway. Forms are trimmed down to necessary inputs, labels are phrased in user-centric language, and trust signals are placed precisely where doubt arises.',
+          ],
+          es: [
+            'La mayoría de las pérdidas se deben a pequeñas fricciones: botones confusos, formularios excesivos o planes de precios poco transparentes.',
+            'Reviso cada paso del embudo reduciendo campos innecesarios y ubicando testimonios y garantías en los momentos de mayor duda.',
+          ],
+          fr: [
+            'La plupart des abandons sont causés par de petites hésitations : intitulés flous, formulaires trop longs ou tarifs ambigus.',
+            'J’examine chaque étape du parcours en allégeant les champs et en plaçant les éléments de réassurance aux endroits stratégiques.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Visual hierarchy that guides attention to the primary CTA',
+          es: 'Jerarquía visual que conduce la atención al llamado a la acción',
+          fr: 'Hiérarchie visuelle guidant l’attention vers l’appel à l’action clé',
+        },
+        paragraphs: {
+          en: [
+            'When visitors arrive on a landing page, they scan before they read. If multiple elements compete with equal visual weight, your primary call to action gets ignored.',
+            'I use deliberate contrast, spatial rhythm, and directional cues in Figma so the eye moves naturally from headline to social proof and settles on your primary conversion button.',
+          ],
+          es: [
+            'Los usuarios escanean antes de leer. Si varios elementos compiten con la misma fuerza visual, el botón de compra pasa desapercibido.',
+            'Aplico contraste calculado y ritmo espacial en Figma para guiar la mirada desde el titular hasta los argumentos clave y la acción principal.',
+          ],
+          fr: [
+            'Les visiteurs parcourent avant de lire. Si trop d’éléments rivalisent d’importance, l’action principale passe inaperçue.',
+            'J’utilise un contraste maîtrisé et un rythme spatial soigné pour guider l’œil du titre jusqu’au bouton d’action principal.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Design tailored for fast load times and Core Web Vitals',
+          es: 'Diseño optimizado para velocidad de carga y Core Web Vitals',
+          fr: 'Design pensé pour la rapidité de chargement et les Core Web Vitals',
+        },
+        paragraphs: {
+          en: [
+            'Conversion rate drops by several percentage points with every second of page load latency. A heavy design loaded with uncompressed assets directly hurts your revenue.',
+            'I design with performance in mind: modern vector assets, crisp CSS layouts, zero layout shifts (CLS), and structured asset delivery that loads instantly on mobile networks.',
+          ],
+          es: [
+            'La conversión se desploma con cada segundo de retraso en la carga. Un diseño pesado perjudica directamente las ventas.',
+            'Diseño teniendo en cuenta el rendimiento: gráficos vectoriales ligeros, estructuras CSS limpias y ausencia total de cambios bruscos de diseño (CLS).',
+          ],
+          fr: [
+            'La conversion chute à chaque seconde de délai au chargement. Une page trop lourde nuit immédiatement aux résultats commerciaux.',
+            'Je conçois en intégrant la performance : éléments vectoriels optimisés, code CSS léger et respect strict des critères Core Web Vitals.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Tools and process for conversion design',
+          es: 'Herramientas y metodología para diseño de conversión',
+          fr: 'Outils et méthode pour le design de conversion',
+        },
+        paragraphs: {
+          en: [
+            'My conversion workflow runs across four milestones: teardown of your current metrics and value proposition, mobile-first wireframing of key narrative blocks, high-fidelity UI design in Figma, and complete responsive handoff.',
+            'Every component is prepared as clean variants in Figma, allowing your marketing and engineering team to run A/B test variations with ease.',
+          ],
+          es: [
+            'Mi proceso avanza en cuatro etapas: análisis del embudo actual, wireframes mobile-first, diseño en Figma y entrega con variantes para pruebas A/B.',
+            'Todos los componentes se preparan como variantes organizadas para facilitar experimentos y optimizaciones continuas.',
+          ],
+          fr: [
+            'Mon approche s’articule en quatre étapes : analyse du tunnel existant, wireframes mobile-first, design dans Figma et livraison de variantes pour tests A/B.',
+            'Les composants sont livrés sous forme de variantes modulables pour tester facilement différentes versions.',
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: {
+          en: 'How does conversion-focused UI differ from general web design?',
+          es: '¿En qué se diferencia el diseño para conversión del diseño web general?',
+          fr: 'En quoi le design orienté conversion diffère-t-il du design web classique ?',
+        },
+        answer: {
+          en: 'General web design often prioritizes novel aesthetic decoration. Conversion design prioritizes user comprehension, objection handling, scannability, and friction-free sign-ups.',
+          es: 'El diseño tradicional suele centrarse en la estética pura. El diseño para conversión prioriza la comprensión rápida, resolver dudas y eliminar fricciones en el registro.',
+          fr: 'Le design classique privilégie souvent l’ornement visuel. Le design de conversion vise la clarté immédiate, la levée des freins et la fluidité de l’inscription.',
+        },
+      },
+      {
+        question: {
+          en: 'Do you help structure the copy and section narrative?',
+          es: '¿Ayudas a estructurar los textos y la narrativa de las secciones?',
+          fr: 'Aidez-vous à structurer les textes et le fil conducteur des sections ?',
+        },
+        answer: {
+          en: 'Yes. I review and organize your existing copy into high-impact section headlines, bulleted benefits, and transparent pricing comparisons.',
+          es: 'Sí. Reviso y organizo tus textos en titulares directos, beneficios claros y comparativas de precios fáciles de asimilar.',
+          fr: 'Oui. J’organise vos contenus en titres percutants, listes d’avantages concrètes et grilles comparatives lisibles.',
+        },
+      },
+      {
+        question: {
+          en: 'Can you optimize our existing landing page without a complete redesign?',
+          es: '¿Puedes optimizar nuestra landing page actual sin un rediseño total?',
+          fr: 'Pouvez-vous optimiser notre page actuelle sans tout refaire de zéro ?',
+        },
+        answer: {
+          en: 'Yes. We can focus specifically on high-leverage areas: redesigning the hero section, restructuring your signup form, or improving your pricing layout.',
+          es: 'Sí. Podemos actuar de forma puntual sobre los elementos más decisivos: el hero inicial, el formulario de captación o la tabla de precios.',
+          fr: 'Oui. Nous pouvons nous concentrer sur les zones à fort impact : l’en-tête, le formulaire d’inscription ou le tableau des tarifs.',
+        },
+      },
+      {
+        question: {
+          en: 'How do you optimize for mobile conversions?',
+          es: '¿Cómo optimizas la conversión en dispositivos móviles?',
+          fr: 'Comment optimisez-vous la conversion sur mobile ?',
+        },
+        answer: {
+          en: 'By making call-to-action buttons sticky to the viewport bottom, using thumb-friendly tap targets, and keeping form inputs large and easy to fill on mobile keyboards.',
+          es: 'Fijando botones de acción en la parte inferior, usando áreas táctiles cómodas para el pulgar y simplificando los formularios móviles.',
+          fr: 'En fixant les boutons d’action en bas d’écran, avec des zones tactiles généreuses et des formulaires rapides à remplir au clavier mobile.',
+        },
+      },
+      {
+        question: {
+          en: 'Can you build the page in Next.js or Webflow?',
+          es: '¿Puedes maquetar la página en Next.js o Webflow?',
+          fr: 'Pouvez-vous intégrer la page en Next.js ou Webflow ?',
+        },
+        answer: {
+          en: 'Yes. I can deliver the finished design as responsive code in Next.js and Tailwind CSS, or build and publish it directly inside Webflow or Framer.',
+          es: 'Sí. Puedo entregar el diseño como código responsive en Next.js y Tailwind CSS, o publicarlo directamente en Webflow o Framer.',
+          fr: 'Oui. Je peux intégrer le design en Next.js et Tailwind CSS, ou le publier directement sous Webflow ou Framer.',
+        },
+      },
+    ],
+    relatedProjects: ['ai-agent-landing', 'stayease'],
+  },
+  {
+    slug: 'ai-product-ux-design',
+    pillar: 'design',
+    number: '09',
+    title: { en: 'AI product UX design', es: 'Diseño UX de productos de IA', fr: 'Design UX de produits IA' },
+    description: {
+      en: 'User interface and experience design for AI products, chatbots, and generative AI dashboards, focused on prompt usability, trust, and streaming response states.',
+      es: 'Diseño UI/UX para productos de IA, chatbots y paneles generativos, centrado en usabilidad de prompts y estados de respuesta en streaming.',
+      fr: 'Design UX de produits d’IA, chatbots et tableaux de bord génératifs, axé sur l’ergonomie des requêtes et les flux de streaming.',
+    },
+    deliverables: {
+      en: [
+        'Conversational chatbot UI patterns with prompt suggestion chips',
+        'Streaming token feedback states, latency loaders, and error recovery flows',
+        'Figma component library tailored for generative outputs and confidence ratings',
+      ],
+      es: [
+        'Patrones de interfaz conversacional con sugerencias dinámicas de prompts',
+        'Estados de carga para respuestas en streaming y recuperación de errores',
+        'Librería de componentes en Figma para resultados generativos y valoraciones',
+      ],
+      fr: [
+        'Interfaces de chatbot conversationnel avec suggestions contextuelles',
+        'Gestion des réponses en streaming, retours d’attente et reprise sur erreur',
+        'Composants Figma adaptés aux sorties d’IA générative et indices de confiance',
+      ],
+    },
+    metaTitle: 'AI Product UX Design & Chatbot UI | Harsh Vaghela',
+    metaDescription:
+      'Specialized AI product UX design for chatbot interfaces and AI dashboard tools in Figma. Focused on human-centered AI usability. Email me your project.',
+    keywords: [
+      'AI product UX design',
+      'chatbot UI design',
+      'AI dashboard interface',
+      'generative AI UX',
+      'LLM interface design',
+    ],
+    heading: {
+      en: 'AI product UX design for intelligent workflows and chatbots',
+      es: 'Diseño UX de productos de IA para flujos inteligentes y chatbots',
+      fr: 'Design UX de produits IA pour flux intelligents et chatbots',
+    },
+    intro: {
+      en: 'AI interfaces introduce unique design challenges: non-deterministic outputs, latency delays, and user skepticism. I design human-centered interfaces for AI tools, LLM copilots, and chatbot workflows that build trust and maintain user control.',
+      es: 'Las interfaces de IA plantean retos únicos: respuestas variables, latencia y dudas del usuario. Diseño productos con IA y asistentes conversacionales que generan confianza y mantienen el control en manos de las personas.',
+      fr: 'Les interfaces d’IA soulèvent des défis spécifiques : réponses non déterministes, latence et scepticisme des utilisateurs. Je conçois des outils IA et assistants qui instaurent la confiance tout en laissant le contrôle à l’utilisateur.',
+    },
+    sections: [
+      {
+        heading: {
+          en: 'Designing conversational interfaces that feel natural and predictable',
+          es: 'Interfaces conversacionales que transmiten naturalidad y control',
+          fr: 'Concevoir des interfaces conversationnelles naturelles et prévisibles',
+        },
+        paragraphs: {
+          en: [
+            'A blank text input is intimidating for most users. When people do not know what an AI tool can do, they struggle to write effective prompts and quickly churn.',
+            'I design structured conversational interfaces with context-aware prompt chips, example queries, and instant follow-up suggestions that guide the user toward successful results.',
+          ],
+          es: [
+            'Un cuadro de texto vacío intimida. Si los usuarios desconocen qué puede resolver la herramienta, redactan peticiones deficientes y abandonan.',
+            'Diseño interfaces con sugerencias contextuales, ejemplos prácticos y opciones de seguimiento que orientan al usuario desde el primer mensaje.',
+          ],
+          fr: [
+            'Un champ de texte vide est intimidant. Sans repères sur les capacités de l’IA, les utilisateurs formulent mal leurs requêtes et décrochent.',
+            'Je conçois des interfaces avec suggestions contextuelles et exemples types guidant l’utilisateur vers des résultats pertinents dès le départ.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Handling latency, streaming states, and hallucination guardrails',
+          es: 'Gestión de latencia, respuestas en streaming y prevención de dudas',
+          fr: 'Gestion de la latence, flux de streaming et limitation des incertitudes',
+        },
+        paragraphs: {
+          en: [
+            'Large language model calls take seconds to generate responses. If the interface does not communicate progress, users assume the system is broken.',
+            'I design polished streaming token animations, progressive disclosure cards, and clear confidence indicators. Crucially, I include inline feedback triggers (like/dislike, copy, regenerate, edit prompt) so users can refine imperfect outputs.',
+          ],
+          es: [
+            'Los modelos de lenguaje requieren segundos para generar respuestas. Sin avisos de progreso claros, el usuario asume un error.',
+            'Diseño animaciones de streaming fluidas y opciones inmediatas para copiar, regenerar o editar la consulta con facilidad.',
+          ],
+          fr: [
+            'Les modèles d’IA demandent plusieurs secondes pour répondre. Sans retour visuel continu, l’utilisateur pense à un dysfonctionnement.',
+            'Je conçois des animations de texte en streaming et des actions directes pour copier, régénérer ou affiner la requête instantanément.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Balancing automated AI actions with user control and transparency',
+          es: 'Equilibrio entre automatización por IA y control del usuario',
+          fr: 'Équilibre entre automatisation IA et contrôle par l’utilisateur',
+        },
+        paragraphs: {
+          en: [
+            'The best AI tools do not replace human judgment; they augment it. When an AI agent performs destructive or multi-step tasks, the interface must ask for explicit confirmation.',
+            'I design transparent visual diffs, review drawers, and step-by-step action previews so users always understand what the AI is about to execute before committing.',
+          ],
+          es: [
+            'Las mejores herramientas de IA potencian el criterio humano, no lo sustituyen. Ante acciones críticas, la interfaz debe pedir confirmación.',
+            'Diseño vistas previas claras y pasos de verificación para que el usuario siempre mantenga el control antes de aplicar cambios.',
+          ],
+          fr: [
+            'Les meilleurs outils IA secondent l’humain sans le remplacer. Sur les actions sensibles, l’interface doit exiger une confirmation explicite.',
+            'Je conçois des prévisualisations comparatives claires pour que l’utilisateur valide chaque étape avant exécution définitive.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Design tools and handoff for AI engineering teams',
+          es: 'Herramientas y entrega para equipos de ingeniería de IA',
+          fr: 'Outils et livraison pour équipes d’ingénierie IA',
+        },
+        paragraphs: {
+          en: [
+            'I focus strictly on UI/UX design and front-end interface architecture in Figma and Next.js — I do not claim to build ML models or train neural networks.',
+            'I deliver comprehensive design specs documenting token streaming states, rate-limit warnings, and empty states so your AI and backend engineers can implement the interface without ambiguity.',
+          ],
+          es: [
+            'Me concentro exclusivamente en diseño UI/UX e integración front-end en Figma y Next.js; no entreno modelos de aprendizaje automático.',
+            'Entrego especificaciones rigurosas que contemplan límites de uso y tiempos de espera para que tu equipo técnico implemente sin dudas.',
+          ],
+          fr: [
+            'Je me concentre strictement sur le design UI/UX et l’intégration front-end dans Figma et Next.js, sans revendiquer l’entraînement de modèles ML.',
+            'Je fournis des spécifications détaillées prévoyant la gestion des quotas et des délais pour une intégration limpide par vos développeurs.',
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: {
+          en: 'Do you develop machine learning models or train AI systems?',
+          es: '¿Desarrollas modelos de machine learning o entrenas sistemas de IA?',
+          fr: 'Développez-vous des modèles d’apprentissage automatique ou de l’IA ?',
+        },
+        answer: {
+          en: 'No. I specialize strictly in UI/UX design and front-end interface engineering for AI products. I collaborate with your AI and data engineering teams who handle the models.',
+          es: 'No. Me especializo exclusivamente en diseño UI/UX e ingeniería de interfaz front-end para productos con IA, colaborando con vuestro equipo técnico.',
+          fr: 'Non. Je suis exclusivement spécialisé dans le design UI/UX et l’ingénierie d’interface front-end, en lien avec vos ingénieurs IA.',
+        },
+      },
+      {
+        question: {
+          en: 'How do you design for AI latency and streaming responses?',
+          es: '¿Cómo diseñas para la latencia y las respuestas en streaming de la IA?',
+          fr: 'Comment concevez-vous pour la latence et les flux de streaming de l’IA ?',
+        },
+        answer: {
+          en: 'By using smooth token-streaming layout updates, typing cursors, and informative multi-step progress steps (e.g., "Searching records...", "Summarizing findings...").',
+          es: 'Mediante animaciones fluidas de escritura y pasos informativos de progreso (ej. "Consultando datos...", "Redactando resumen...").',
+          fr: 'En prévoyant un affichage progressif fluide et des étapes d’avancement lisibles (ex. "Recherche en cours...", "Synthèse des données...").',
+        },
+      },
+      {
+        question: {
+          en: 'What types of AI products have you designed interfaces for?',
+          es: '¿Para qué tipo de productos de IA has diseñado interfaces?',
+          fr: 'Pour quels types de produits IA avez-vous conçu des interfaces ?',
+        },
+        answer: {
+          en: 'Conversational copilots, AI landing pages, document summarization tools, and automated operational task assistants.',
+          es: 'Asistentes conversacionales, landing pages para agentes de IA, herramientas de síntesis documental y paneles operativos.',
+          fr: 'Assistants conversationnels, landing pages pour agents IA, outils d’analyse de documents et tableaux de bord opérationnels.',
+        },
+      },
+      {
+        question: {
+          en: 'Can you design both conversational chatbots and dashboard views?',
+          es: '¿Puedes diseñar tanto chatbots conversacionales como paneles completos?',
+          fr: 'Pouvez-vous concevoir à la fois des chatbots et des tableaux de bord ?',
+        },
+        answer: {
+          en: 'Yes. Modern AI products often blend both: a core analytics dashboard with a persistent conversational copilot sidebar for on-demand queries.',
+          es: 'Sí. Los productos modernos combinan ambos: un panel de control con un asistente conversacional lateral para consultas en tiempo real.',
+          fr: 'Oui. Les produits récents marient souvent les deux : un tableau de bord analytique complété par un assistant conversationnel latéral.',
+        },
+      },
+      {
+        question: {
+          en: 'Can you build the front end in Next.js?',
+          es: '¿Puedes maquetar el front-end en Next.js?',
+          fr: 'Pouvez-vous intégrer le front-end en Next.js ?',
+        },
+        answer: {
+          en: 'Yes. I can build the responsive front end in Next.js and Tailwind CSS, integrating modern React streaming hooks ready for your AI API backend.',
+          es: 'Sí. Puedo construir el front-end en Next.js y Tailwind CSS con hooks de React preparados para conectar con vuestra API de IA.',
+          fr: 'Oui. Je peux développer l’interface en Next.js et Tailwind CSS avec les hooks React adaptés aux flux de streaming de votre API.',
+        },
+      },
+    ],
+    relatedProjects: ['ai-agent-landing', 'zenith'],
+  },
+  {
     slug: 'custom-web-development',
     pillar: 'development',
     featured: true,
@@ -858,7 +1449,7 @@ export const services: Service[] = [
         'Code source livré sur votre dépôt, pensé pour être maintenu par votre équipe',
       ],
     },
-    metaTitle: 'Custom Web Development in React & Next.js',
+    metaTitle: 'Custom Web Development & Next.js Builds | Harsh Vaghela',
     metaDescription:
       'Custom website and web app development in React, Next.js and Tailwind CSS: fast, accessible, responsive front ends delivered as readable source code in your own repository.',
     keywords: [
@@ -988,7 +1579,7 @@ export const services: Service[] = [
         'Recette responsive et tests multi-navigateurs avant mise en ligne',
       ],
     },
-    metaTitle: 'Figma to React & Next.js Development',
+    metaTitle: 'Figma to React & Next.js Development | Harsh Vaghela',
     metaDescription:
       'Design-to-code front-end builds: your Figma file turned into responsive React, Next.js and Tailwind CSS components, QA-tested across browsers, matching the design.',
     keywords: [
@@ -1125,7 +1716,7 @@ export const services: Service[] = [
         'Tracking et événements configurés dans votre outil d\'analyse',
       ],
     },
-    metaTitle: 'Landing Page Design and Development',
+    metaTitle: 'Landing Page Design and Development | Harsh Vaghela',
     metaDescription:
       'A single high-intent landing page designed and built end to end: Figma design, fast responsive build in Next.js, Webflow or Framer, and analytics tracking.',
     keywords: [
@@ -1262,7 +1853,7 @@ export const services: Service[] = [
         'Plan de redirections d\'URL et stratégie de maintien du référencement',
       ],
     },
-    metaTitle: 'Website Redesign Services: UI Design & Rebuild',
+    metaTitle: 'Website Redesign Services: UI & Rebuild | Harsh Vaghela',
     metaDescription:
       'Full website redesign services: modern Figma UI design, fast responsive front-end rebuild in Next.js or Webflow, and SEO migration protection.',
     keywords: [
@@ -1403,7 +1994,7 @@ export const services: Service[] = [
         'Animations fluides, mise en page responsive et prise en main de l\'éditeur',
       ],
     },
-    metaTitle: 'Webflow Development Services: Custom CMS & Responsive Sites',
+    metaTitle: 'Webflow Development Services: Custom CMS | Harsh Vaghela',
     metaDescription:
       'Freelance Webflow developer: custom websites built to Client-First standards, structured CMS collections, responsive design and smooth interactions.',
     keywords: [
@@ -1544,7 +2135,7 @@ export const services: Service[] = [
         'Configuration du CMS Framer pour blogs, actualités et changelogs',
       ],
     },
-    metaTitle: 'Framer Website Development Services',
+    metaTitle: 'Framer Website Development Services | Harsh Vaghela',
     metaDescription:
       'Freelance Framer developer: fast marketing sites, interactive landing pages, fluid scroll animations and complete Framer CMS setup.',
     keywords: [
@@ -1657,6 +2248,203 @@ export const services: Service[] = [
       },
     ],
     relatedProjects: ['ai-agent-landing', 'stayease'],
+  },
+  {
+    slug: 'mvp-development',
+    pillar: 'development',
+    number: '07',
+    title: { en: 'MVP development for startups', es: 'Desarrollo de MVP para startups', fr: 'Développement de MVP pour startups' },
+    description: {
+      en: 'Rapid MVP design and front-end development for startups: core flows designed in Figma and built as a working Next.js web application with Firebase integration.',
+      es: 'Diseño y desarrollo rápido de MVP para startups: flujos diseñados en Figma y construidos como aplicación web en Next.js con Firebase.',
+      fr: 'Conception et développement rapide de MVP pour startups : parcours clés conçus dans Figma et intégrés en Next.js avec Firebase.',
+    },
+    deliverables: {
+      en: [
+        'Essential MVP interface designs in Figma covering core user task loops',
+        'Responsive, production-ready front-end build in Next.js and Tailwind CSS',
+        'Firebase authentication, Firestore setup, and clean component architecture',
+      ],
+      es: [
+        'Diseño esencial de pantallas de MVP en Figma para los flujos prioritarios',
+        'Código front-end en Next.js y Tailwind CSS listo para producción',
+        'Autenticación en Firebase, base de datos Firestore y componentes modulares',
+      ],
+      fr: [
+        'Conception d’écrans clés pour MVP dans Figma sur les flux prioritaires',
+        'Intégration front-end responsive et prête pour la production en Next.js',
+        'Authentification Firebase, base Firestore et architecture propre de composants',
+      ],
+    },
+    metaTitle: 'MVP Development for Startups (Next.js) | Harsh Vaghela',
+    metaDescription:
+      'Rapid MVP development for startups in Next.js and Firebase. I design in Figma and code responsive web apps ready for user testing. Email me your project.',
+    keywords: [
+      'MVP development for startups',
+      'Next.js Firebase MVP',
+      'startup MVP design',
+      'rapid MVP build',
+      'freelance MVP developer',
+    ],
+    heading: {
+      en: 'MVP development for startups: from Figma to live Next.js app',
+      es: 'Desarrollo de MVP para startups: de Figma a la aplicación en Next.js',
+      fr: 'Développement de MVP pour startups : de Figma à l’application Next.js',
+    },
+    intro: {
+      en: 'The goal of an MVP is to learn from real users as quickly and affordably as possible. I help startup founders define their core value loop, design clean Figma screens, and build a working Next.js + Firebase web application ready for customer validation.',
+      es: 'El objetivo de un MVP es aprender de usuarios reales lo más rápido posible. Ayudo a fundadores a definir su flujo clave, diseñar pantallas en Figma y construir una aplicación web funcional en Next.js y Firebase.',
+      fr: 'Le but d’un MVP est de valider votre proposition auprès de vrais utilisateurs au plus vite. J’aide les fondateurs à isoler leur flux clé, concevoir les écrans dans Figma et développer une application en Next.js et Firebase.',
+    },
+    sections: [
+      {
+        heading: {
+          en: 'Scoped strictly to core value: validating product-market fit',
+          es: 'Enfocado estrictamente en la propuesta de valor esencial',
+          fr: 'Cadré strictement sur la valeur clé : valider l’adéquation produit-marché',
+        },
+        paragraphs: {
+          en: [
+            'Most early startups run out of runway before launching because they try to build every feature imaginable on day one. A successful MVP should solve exactly one core problem exceptionally well.',
+            'I work directly with you to strip away secondary features and focus exclusively on the primary workflow that makes your product indispensable to early adopters.',
+          ],
+          es: [
+            'Muchas startups agotan sus recursos antes del lanzamiento por intentar construir demasiadas funciones. Un MVP eficaz debe resolver un único problema con excelencia.',
+            'Trabajo contigo para descartar lo secundario y centrar los esfuerzos en el flujo principal que convence a los primeros usuarios.',
+          ],
+          fr: [
+            'Beaucoup de projets s’épuisent avant même de sortir en voulant trop en faire. Un MVP réussi doit résoudre un seul problème majeur avec brio.',
+            'Je vous aide à éliminer le superflu pour vous concentrer sur le parcours essentiel qui séduira vos premiers utilisateurs.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Production-grade Next.js front end with scalable Tailwind styling',
+          es: 'Front-end en Next.js listo para producción con Tailwind CSS',
+          fr: 'Front-end de niveau production en Next.js avec Tailwind CSS',
+        },
+        paragraphs: {
+          en: [
+            'An MVP should not be built on throwaway code. I build your web application in Next.js (App Router) with clean TypeScript and Tailwind CSS, creating a solid architectural foundation that can grow with your company.',
+            'The code is organized into reusable React components matching your Figma design tokens, ensuring fast page load times, SEO optimization, and effortless maintenance.',
+          ],
+          es: [
+            'Un MVP no tiene por qué usar código desechable. Construyo tu aplicación en Next.js con TypeScript y Tailwind CSS sobre una base técnica escalable.',
+            'El código se estructura en componentes modulares que reflejan las pantallas de Figma, garantizando velocidad y facilidad de mantenimiento.',
+          ],
+          fr: [
+            'Un MVP ne doit pas reposer sur du code jetable. Je développe votre application en Next.js avec TypeScript et Tailwind CSS sur des bases saines.',
+            'Le code est structuré en composants modulaires alignés sur vos maquettes Figma, garantissant performance et maintenabilité.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Firebase backend integration for authentication and real-time data',
+          es: 'Integración de Firebase para autenticación y base de datos en tiempo real',
+          fr: 'Intégration Firebase pour l’authentification et les données en temps réel',
+        },
+        paragraphs: {
+          en: [
+            'Rather than over-engineering complex microservices, I leverage Firebase to handle user authentication (Google login, email/password), Firestore database operations, and secure cloud storage.',
+            'This serverless backend setup allows early startups to launch rapidly, scale automatically from zero to thousands of users, and incur near-zero hosting costs during validation.',
+          ],
+          es: [
+            'En lugar de sobrediseñar servidores complejos, empleo Firebase para autenticación de usuarios, base de datos Firestore y almacenamiento seguro.',
+            'Esta arquitectura serverless permite validar rápido, escalar sin complicaciones y mantener costes de servidor mínimos al inicio.',
+          ],
+          fr: [
+            'Plutôt que de concevoir des architectures serveurs lourdes, j’utilise Firebase pour gérer l’authentification, Firestore et le stockage sécurisé.',
+            'Cette approche serverless permet de sortir vite, d’évoluer sans friction et de limiter les coûts d’infrastructure au démarrage.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Straightforward milestone process for solo founders',
+          es: 'Proceso por hitos transparente para fundadores',
+          fr: 'Processus par jalons clair pour créateurs de projets',
+        },
+        paragraphs: {
+          en: [
+            'My MVP sprint runs across 4 distinct phases: 1. Scope definition and user journey wireframes, 2. High-fidelity UI design in Figma, 3. Front-end Next.js and Firebase integration, 4. Cross-browser QA and deployment to Vercel.',
+            'All code is delivered directly to your GitHub repository and Firebase project. You own 100% of the intellectual property with zero agency lock-in.',
+          ],
+          es: [
+            'El desarrollo del MVP se divide en 4 fases: definición y wireframes, diseño en Figma, programación en Next.js y Firebase, y pruebas previas al despliegue en Vercel.',
+            'Todo el código se entrega en tu cuenta de GitHub y proyecto de Firebase, con plena propiedad de los activos sin ataduras.',
+          ],
+          fr: [
+            'Le développement s’organise en 4 étapes : cadrage et wireframes, design Figma, intégration Next.js/Firebase et validation avant déploiement sur Vercel.',
+            'L’ensemble du code est livré sur votre compte GitHub et projet Firebase, avec transfert total de propriété intellectuelle.',
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: {
+          en: 'What tech stack do you use for startup MVPs?',
+          es: '¿Qué stack tecnológico utilizas para los MVP de startups?',
+          fr: 'Quelle pile technique utilisez-vous pour les MVP de startups ?',
+        },
+        answer: {
+          en: 'Figma for UI/UX design, Next.js and React with TypeScript for the front end, Tailwind CSS for styling, and Firebase for authentication and database management.',
+          es: 'Figma para diseño UI/UX, Next.js y React con TypeScript en el front-end, Tailwind CSS para estilos y Firebase para autenticación y base de datos.',
+          fr: 'Figma pour le design, Next.js et React avec TypeScript pour le front-end, Tailwind CSS pour le style et Firebase pour la base de données.',
+        },
+      },
+      {
+        question: {
+          en: 'Why use Next.js and Firebase for an early MVP?',
+          es: '¿Por qué usar Next.js y Firebase para un MVP inicial?',
+          fr: 'Pourquoi utiliser Next.js et Firebase pour un premier MVP ?',
+        },
+        answer: {
+          en: 'It is the fastest path from concept to live application: enterprise-grade performance, automatic SEO optimization, secure out-of-the-box authentication, and zero initial server costs.',
+          es: 'Es el camino más rápido para publicar: alto rendimiento, SEO automático, autenticación segura y costes de servidor mínimos.',
+          fr: 'C’est le moyen le plus rapide d’aboutir à un produit en ligne : excellentes performances, bon référencement et coûts réduits au lancement.',
+        },
+      },
+      {
+        question: {
+          en: 'How long does a typical MVP build take?',
+          es: '¿Cuánto tiempo lleva construir un MVP típico?',
+          fr: 'Combien de temps prend la réalisation d’un MVP classique ?',
+        },
+        answer: {
+          en: 'A focused MVP covering 5 to 10 core screens typically takes 3 to 5 weeks from initial wireframes to production deployment on Vercel.',
+          es: 'Un MVP enfocado con 5 a 10 pantallas principales suele completarse en 3 a 5 semanas desde los wireframes hasta la publicación en Vercel.',
+          fr: 'Un MVP ciblé de 5 à 10 écrans majeurs requiert généralement 3 à 5 semaines des premiers schémas à la mise en ligne sur Vercel.',
+        },
+      },
+      {
+        question: {
+          en: 'Who owns the GitHub repository and Firebase project?',
+          es: '¿Quién es el propietario del repositorio de GitHub y del proyecto de Firebase?',
+          fr: 'À qui appartiennent le dépôt GitHub et le projet Firebase ?',
+        },
+        answer: {
+          en: 'You do. The code is committed directly to your GitHub organization and deployed to your Vercel and Firebase accounts. I hold no proprietary lock-in.',
+          es: 'Tú, en todo momento. El código se entrega en tu cuenta de GitHub y se publica en tus proyectos de Vercel y Firebase sin ataduras.',
+          fr: 'Vous, exclusivement. Le code est livré sur votre dépôt GitHub et déployé sur vos comptes Vercel et Firebase sans dépendance.',
+        },
+      },
+      {
+        question: {
+          en: 'Can the codebase scale after we raise funding or grow users?',
+          es: '¿Puede escalar el código tras conseguir inversión o aumentar de usuarios?',
+          fr: 'Le code peut-il évoluer après une levée de fonds ou une hausse du trafic ?',
+        },
+        answer: {
+          en: 'Yes. Because the application is written in clean, modular TypeScript with Next.js, future engineers can easily extend the features or connect custom backend services.',
+          es: 'Sí. Al emplear TypeScript modular y Next.js, cualquier desarrollador puede ampliar las funciones o conectar nuevos servicios de back-end más adelante.',
+          fr: 'Oui. Grâce à une architecture TypeScript propre en Next.js, de futurs développeurs pourront facilement enrichir les fonctionnalités par la suite.',
+        },
+      },
+    ],
+    relatedProjects: ['ai-agent-landing', 'zenith'],
   },
 ]
 

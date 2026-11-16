@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import { projects, getProject, getRelatedProjects } from './projects'
 import { articles, getArticle } from './articles'
 import { services, getService, servicesByPillar } from './services'
+import { industries, getIndustry } from './industries'
 import { pillars, pillarOrder, pillarSlugs } from './pillars'
 import { processPhases, processFaqs } from './process'
 import { legalDocuments } from './legal'
@@ -370,6 +371,48 @@ describe('legal documents', () => {
         expect(doc.sections.length).toBeGreaterThan(0)
       }
     }
+  })
+})
+
+describe('industries', () => {
+  it('has unique slugs and resolves by slug', () => {
+    const slugs = industries.map((ind) => ind.slug)
+    expect(new Set(slugs).size).toBe(slugs.length)
+    expect(getIndustry(slugs[0]!)?.slug).toBe(slugs[0])
+    expect(getIndustry('non-existent')).toBeUndefined()
+  })
+
+  it('references case studies and services that exist', () => {
+    const projectSlugs = new Set(projects.map((p) => p.slug))
+    for (const ind of industries) {
+      expect(ind.relatedProjects.length).toBeGreaterThan(0)
+      for (const pSlug of ind.relatedProjects) {
+        expect(projectSlugs).toContain(pSlug)
+      }
+      expect(ind.relatedServices.length).toBeGreaterThan(0)
+      for (const sSlug of ind.relatedServices) {
+        expect(getService(sSlug)).toBeDefined()
+      }
+    }
+  })
+
+  it('carries copy for every locale', () => {
+    for (const ind of industries) {
+      for (const locale of locales) {
+        expect(ind.title[locale]).toBeTruthy()
+        expect(ind.heading[locale]).toBeTruthy()
+        expect(ind.intro[locale]).toBeTruthy()
+        expect(ind.sections.length).toBeGreaterThan(0)
+        expect(ind.faqs.length).toBeGreaterThan(0)
+      }
+    }
+  })
+
+  it('has distinct meta titles and descriptions', () => {
+    const titles = industries.map((ind) => ind.metaTitle)
+    const descriptions = industries.map((ind) => ind.metaDescription)
+    expect(new Set(titles).size).toBe(titles.length)
+    expect(new Set(descriptions).size).toBe(descriptions.length)
   })
 })
 

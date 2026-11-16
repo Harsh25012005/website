@@ -1258,7 +1258,7 @@ export const articles: Article[] = [
     ],
     gallery: [],
     relatedProjects: ['expenza', 'crave', 'cleaning-services-app'],
-    relatedServices: ['ux-research-wireframing', 'web-ui-design'],
+    relatedServices: ['ux-strategy', 'web-ui-design'],
   },
 ]
 

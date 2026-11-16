@@ -340,3 +340,18 @@ export type Testimonial = {
   name: string
   lines: Localized<string[]>
 }
+
+export type IndustryPage = {
+  slug: string
+  title: Localized<string>
+  metaTitle: string
+  metaDescription: string
+  keywords: string[]
+  heading: Localized<string>
+  intro: Localized<string>
+  sections: ContentSection[]
+  faqs: Faq[]
+  relatedProjects: string[]
+  relatedServices: string[]
+}
+
