@@ -110,7 +110,7 @@ export const site = {
    * tells crawlers the entire site changed on every deploy, which is false and
    * gets the signal discounted wholesale.
    */
-  contentUpdated: '2026-11-16',
+  contentUpdated: '2026-12-07',
   /**
    * ⚠️ PLACEHOLDER URLS — REPLACE BEFORE LAUNCH. ⚠️
    *

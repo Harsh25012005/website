@@ -7,6 +7,7 @@ import { localIntro, localSections, localFaqs } from '@/content/local'
 import { services } from '@/content/services'
 import { site } from '@/content/site'
 import { getDictionary } from '@/content/dictionary'
+import { projects } from '@/content/projects'
 import { isLocale, localizedPath } from '@/lib/i18n'
 import { buildMetadata } from '@/lib/seo'
 import {
@@ -157,6 +158,19 @@ export default async function AhmedabadPage({ params }: PageProps) {
                   </p>
                 </Link>
               </Reveal>
+            ))}
+          </ul>
+
+          <ul className="mt-12 grid gap-x-8 gap-y-3 border-t border-[var(--color-border)] pt-10 md:grid-cols-3">
+            {projects.map((project) => (
+              <li key={project.slug}>
+                <Link
+                  href={localizedPath(locale, `/work/${project.slug}`)}
+                  className="text-[15px] leading-[1.55] text-[var(--color-text-muted)] transition-colors hover:text-white"
+                >
+                  {project.title[locale]}: {project.discipline[locale]}
+                </Link>
+              </li>
             ))}
           </ul>
 

@@ -16,6 +16,14 @@ export function GET() {
     '',
     `> ${site.jobTitle} based in ${site.city.en}, ${site.country}.`,
     '',
+    '## About',
+    link('About', '/about', `Background of ${site.name}.`),
+    link(
+      'UI/UX designer in Ahmedabad',
+      '/ui-ux-designer-in-ahmedabad',
+      'Local design services in Ahmedabad, Gujarat.',
+    ),
+    '',
     '## Case studies',
     ...projects
       .filter((project) => !project.upcoming)

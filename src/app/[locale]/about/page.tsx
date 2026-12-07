@@ -19,7 +19,7 @@ type PageProps = { params: Promise<{ locale: string }> }
 
 // Previously "About — Harsh Vaghela", which the layout template turned into
 // "About — Harsh Vaghela - Harsh Vaghela". The topic alone is what belongs here.
-const TITLE = 'About: UI/UX Designer & Front-End Developer'
+const TITLE = 'About Harsh Vaghela, UI/UX Designer in Ahmedabad'
 const DESCRIPTION =
   'Harsh Vaghela is a freelance UI/UX and product designer in Ahmedabad, India, with 2+ years designing design systems, web UI, mobile app and SaaS products in Figma and building them in React and Next.js.'
 
@@ -31,6 +31,7 @@ export async function generateMetadata({ params }: PageProps) {
     locale,
     path: '/about',
     title: TITLE,
+    titleIsAbsolute: true,
     description: DESCRIPTION,
     imageAlt: `${site.name}, ${site.role[locale]} based in ${site.location[locale]}`,
     keywords: [

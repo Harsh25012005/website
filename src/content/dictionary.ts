@@ -101,7 +101,7 @@ const dictionaries = {
       copyEmailAria: 'Copy email address design.harsh25@gmail.com to clipboard',
     },
     home: {
-      title: 'UI/UX Designer & Product Developer | Harsh Vaghela',
+      title: 'Harsh Vaghela: UI/UX Designer & Product Developer in India',
       description:
         'Freelance UI/UX designer and product developer in India. I design mobile apps, SaaS dashboards, and build them in Figma to Next.js. Email me your project.',
       ogImageAlt: 'Harsh Vaghela, UI/UX designer and product developer',

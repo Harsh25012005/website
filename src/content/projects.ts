@@ -644,6 +644,50 @@ export const projects: Project[] = [
   },
   {
     slug: 'expenza',
+    metaDescription: {
+      en: "Expense tracker app UI/UX case study: Shake-to-Add capture, a warm light design system and local-first data, built in React Native and Expo.",
+      es: "Caso de estudio UI/UX de una app de gastos: captura Shake-to-Add, sistema visual claro y datos en el dispositivo, creada en React Native y Expo.",
+      fr: "Étude de cas UI/UX d'une application de dépenses : saisie Shake-to-Add, interface claire et données locales, développée en React Native et Expo.",
+    },
+    updated: '2026-12-07',
+    faqs: [
+      {
+        question: {
+          en: "How does Shake-to-Add work in Expenza?",
+          es: "¿Cómo funciona Shake-to-Add en Expenza?",
+          fr: "Comment fonctionne Shake-to-Add dans Expenza ?",
+        },
+        answer: {
+          en: "A flick of the wrist opens the add-expense sheet. An accelerometer filter with a 1,500 ms cooldown limits false triggers, and quick-amount chips let you log round sums without the keyboard.",
+          es: "Un giro de muñeca abre la hoja para añadir un gasto. Un filtro del acelerómetro con una pausa de 1.500 ms limita las activaciones falsas, y los botones de importe rápido evitan usar el teclado.",
+          fr: "Un coup de poignet ouvre la saisie d'une dépense. Un filtre d'accéléromètre avec un délai de 1 500 ms limite les faux déclenchements, et des montants rapides évitent le clavier.",
+        },
+      },
+      {
+        question: {
+          en: "Where does Expenza store financial data?",
+          es: "¿Dónde guarda Expenza los datos financieros?",
+          fr: "Où Expenza stocke-t-il les données financières ?",
+        },
+        answer: {
+          en: "On the device. No account is required and there is no external telemetry. Data can be exported to Excel, PDF or JSON.",
+          es: "En el dispositivo. No requiere cuenta ni envía telemetría externa. Los datos se pueden exportar a Excel, PDF o JSON.",
+          fr: "Sur l'appareil. Aucun compte n'est requis et aucune télémétrie externe n'est envoyée. Les données s'exportent en Excel, PDF ou JSON.",
+        },
+      },
+      {
+        question: {
+          en: "What was Expenza built with?",
+          es: "¿Con qué se construyó Expenza?",
+          fr: "Avec quoi Expenza a-t-il été développé ?",
+        },
+        answer: {
+          en: "It was designed in Figma and built with React Native and Expo for iOS and Android.",
+          es: "Se diseñó en Figma y se construyó con React Native y Expo para iOS y Android.",
+          fr: "L'application a été conçue dans Figma et développée avec React Native et Expo pour iOS et Android.",
+        },
+      },
+    ],
     title: { en: 'Expenza', es: 'Expenza', fr: 'Expenza' },
     discipline: {
       en: 'Gesture-driven expense tracker app UI/UX',
@@ -944,6 +988,50 @@ export const projects: Project[] = [
   },
   {
     slug: 'zenith',
+    metaDescription: {
+      en: "Task management app UI/UX case study: light and dark themes from one token set, with progress, priority and status readable without relying on colour.",
+      es: "Caso de estudio UI/UX de una app de tareas: temas claro y oscuro desde un solo conjunto de tokens, con estado legible sin depender del color.",
+      fr: "Étude de cas UI/UX d'une application de tâches : thèmes clair et sombre issus des mêmes tokens, avec un statut lisible sans dépendre de la couleur.",
+    },
+    updated: '2026-12-07',
+    faqs: [
+      {
+        question: {
+          en: "Is Zenith a live product?",
+          es: "¿Es Zenith un producto publicado?",
+          fr: "Zenith est-il un produit en ligne ?",
+        },
+        answer: {
+          en: "No. It is a self-initiated concept designed in Figma, so there is no usage data behind it.",
+          es: "No. Es un concepto de iniciativa propia diseñado en Figma, por lo que no tiene datos de uso.",
+          fr: "Non. C'est un concept personnel conçu dans Figma, sans données d'utilisation.",
+        },
+      },
+      {
+        question: {
+          en: "How are light and dark mode kept consistent?",
+          es: "¿Cómo se mantienen coherentes los modos claro y oscuro?",
+          fr: "Comment les modes clair et sombre restent-ils cohérents ?",
+        },
+        answer: {
+          en: "Both themes read from one set of colour, type and spacing tokens, and every screen was designed in both rather than inverted.",
+          es: "Ambos temas usan un único conjunto de tokens de color, tipografía y espaciado, y cada pantalla se diseñó en los dos en lugar de invertirse.",
+          fr: "Les deux thèmes utilisent les mêmes tokens de couleur, de typographie et d'espacement, et chaque écran a été dessiné dans les deux plutôt qu'inversé.",
+        },
+      },
+      {
+        question: {
+          en: "How is task priority shown without relying on colour?",
+          es: "¿Cómo se muestra la prioridad sin depender del color?",
+          fr: "Comment la priorité est-elle indiquée sans la couleur seule ?",
+        },
+        answer: {
+          en: "Priority is written as a label such as High, with colour only reinforcing it, and progress uses a segmented bar with a count.",
+          es: "La prioridad se escribe como etiqueta, por ejemplo High, y el color solo la refuerza; el progreso usa una barra segmentada con un recuento.",
+          fr: "La priorité est écrite en toutes lettres, par exemple High, la couleur ne faisant que la renforcer ; la progression utilise une barre segmentée avec un compteur.",
+        },
+      },
+    ],
     title: { en: 'Zenith', es: 'Zenith', fr: 'Zenith' },
     discipline: {
       en: 'Task management app UI/UX',
@@ -1166,6 +1254,50 @@ export const projects: Project[] = [
   },
   {
     slug: 'crave',
+    metaDescription: {
+      en: "Food delivery app UI/UX case study: a dark theme led by food photography, one action colour and a home screen built for undecided customers.",
+      es: "Caso de estudio UI/UX de una app de delivery: tema oscuro guiado por la fotografía, un color de acción y un inicio pensado para clientes indecisos.",
+      fr: "Étude de cas UI/UX d'une application de livraison : thème sombre porté par la photo, une couleur d'action et un accueil pensé pour les indécis.",
+    },
+    updated: '2026-12-07',
+    faqs: [
+      {
+        question: {
+          en: "Why does Crave use a dark theme?",
+          es: "¿Por qué Crave usa un tema oscuro?",
+          fr: "Pourquoi Crave utilise-t-il un thème sombre ?",
+        },
+        answer: {
+          en: "On a near-black surface the food photography becomes the brightest thing on screen, so it leads the decision.",
+          es: "Sobre un fondo casi negro, la fotografía de la comida es lo más luminoso de la pantalla y guía la decisión.",
+          fr: "Sur un fond presque noir, la photo des plats devient l'élément le plus lumineux et guide le choix.",
+        },
+      },
+      {
+        question: {
+          en: "How is the food delivery home screen organised?",
+          es: "¿Cómo se organiza la pantalla de inicio?",
+          fr: "Comment l'écran d'accueil est-il organisé ?",
+        },
+        answer: {
+          en: "Categories come first, then offers, then trending places, ordered by how undecided the visitor is. The delivery address stays at the top.",
+          es: "Primero las categorías, luego las ofertas y después las tendencias, según lo indeciso que esté el usuario. La dirección de entrega permanece arriba.",
+          fr: "D'abord les catégories, puis les offres, puis les tendances, selon le degré d'hésitation. L'adresse de livraison reste en haut.",
+        },
+      },
+      {
+        question: {
+          en: "Is Crave a live product?",
+          es: "¿Es Crave un producto publicado?",
+          fr: "Crave est-il un produit en ligne ?",
+        },
+        answer: {
+          en: "No. It is a self-initiated concept and prototype, so there is no order volume to report.",
+          es: "No. Es un concepto y prototipo de iniciativa propia, así que no hay volumen de pedidos que mostrar.",
+          fr: "Non. C'est un concept et prototype personnel, sans volume de commandes à communiquer.",
+        },
+      },
+    ],
     title: { en: 'Crave', es: 'Crave', fr: 'Crave' },
     discipline: {
       en: 'Food delivery app UI/UX',
@@ -1348,6 +1480,50 @@ export const projects: Project[] = [
   },
   {
     slug: 'stayease',
+    metaDescription: {
+      en: "Hotel booking website UI/UX case study: a search bar designed first, stay-type tabs and destination cards for travellers who have not picked a city.",
+      es: "Caso de estudio UI/UX de una web de reservas de hotel: buscador diseñado primero, pestañas por tipo de estancia y tarjetas de destinos.",
+      fr: "Étude de cas UI/UX d'un site de réservation d'hôtel : barre de recherche conçue en premier, onglets par type de séjour et cartes de destinations.",
+    },
+    updated: '2026-12-07',
+    faqs: [
+      {
+        question: {
+          en: "What makes a good hotel booking search bar?",
+          es: "¿Qué hace bueno un buscador de reservas de hotel?",
+          fr: "Qu'est-ce qu'une bonne barre de recherche hôtelière ?",
+        },
+        answer: {
+          en: "In this concept the destination, check-in, check-out and traveller fields stay labelled and visible, so visitors can always see what they have filled in.",
+          es: "En este concepto, destino, entrada, salida y viajeros permanecen etiquetados y visibles, para ver siempre lo que ya se ha rellenado.",
+          fr: "Dans ce concept, destination, arrivée, départ et voyageurs restent libellés et visibles, pour toujours voir ce qui est rempli.",
+        },
+      },
+      {
+        question: {
+          en: "Why choose the stay type before the destination?",
+          es: "¿Por qué elegir el tipo de estancia antes del destino?",
+          fr: "Pourquoi choisir le type de séjour avant la destination ?",
+        },
+        answer: {
+          en: "A villa search and a homestay search are different searches. Setting the type first avoids showing listings the visitor never wanted.",
+          es: "Buscar una villa y buscar una casa de huéspedes son búsquedas distintas. Elegir el tipo primero evita mostrar alojamientos no deseados.",
+          fr: "Chercher une villa ou un logement chez l'habitant sont deux recherches différentes. Choisir d'abord le type évite les résultats non voulus.",
+        },
+      },
+      {
+        question: {
+          en: "Is StayEase a real booking site?",
+          es: "¿Es StayEase un sitio de reservas real?",
+          fr: "StayEase est-il un vrai site de réservation ?",
+        },
+        answer: {
+          en: "No. It is a self-initiated homepage concept designed in Figma. No bookings were taken.",
+          es: "No. Es un concepto de página de inicio de iniciativa propia diseñado en Figma. No se han hecho reservas.",
+          fr: "Non. C'est un concept de page d'accueil personnel conçu dans Figma. Aucune réservation n'a été prise.",
+        },
+      },
+    ],
     title: { en: 'StayEase', es: 'StayEase', fr: 'StayEase' },
     discipline: {
       en: 'Hotel booking website UI/UX',
@@ -1519,6 +1695,50 @@ export const projects: Project[] = [
   },
   {
     slug: 'cleaning-services-app',
+    metaDescription: {
+      en: "Home cleaning booking app UI/UX case study: category-first browsing, before-and-after comparison, slot scheduling and a bookings list with status.",
+      es: "Caso de estudio UI/UX de una app de limpieza a domicilio: categorías, comparación antes y después, elección de horario y lista de reservas.",
+      fr: "Étude de cas UI/UX d'une application de ménage à domicile : catégories, comparaison avant-après, choix de créneau et liste des réservations.",
+    },
+    updated: '2026-12-07',
+    faqs: [
+      {
+        question: {
+          en: "How do you design a booking flow for a cleaning service app?",
+          es: "¿Cómo se diseña el flujo de reserva de una app de limpieza?",
+          fr: "Comment concevoir le parcours de réservation d'une application de ménage ?",
+        },
+        answer: {
+          en: "This concept starts with the item to be cleaned, shows the starting price at every step, groups time slots by part of day and carries the address forward.",
+          es: "Este concepto empieza por lo que se va a limpiar, muestra el precio inicial en cada paso, agrupa los horarios por franjas y conserva la dirección.",
+          fr: "Ce concept part de l'objet à nettoyer, affiche le prix de départ à chaque étape, regroupe les créneaux par moment de la journée et conserve l'adresse.",
+        },
+      },
+      {
+        question: {
+          en: "How do you show a service that has no product photo?",
+          es: "¿Cómo se muestra un servicio sin foto de producto?",
+          fr: "Comment montrer un service sans photo de produit ?",
+        },
+        answer: {
+          en: "With a draggable before-and-after comparison on the service page, which shows the result instead of describing it.",
+          es: "Con una comparación antes y después deslizable en la página del servicio, que muestra el resultado en lugar de describirlo.",
+          fr: "Avec une comparaison avant-après à faire glisser sur la page du service, qui montre le résultat au lieu de le décrire.",
+        },
+      },
+      {
+        question: {
+          en: "Has this cleaning app been built?",
+          es: "¿Se ha desarrollado esta app de limpieza?",
+          fr: "Cette application a-t-elle été développée ?",
+        },
+        answer: {
+          en: "No. It is an unbuilt, untested concept designed in Figma, and no booking numbers are claimed.",
+          es: "No. Es un concepto sin desarrollar ni probar, diseñado en Figma, y no se declaran cifras de reservas.",
+          fr: "Non. C'est un concept conçu dans Figma, ni développé ni testé, sans chiffres de réservation.",
+        },
+      },
+    ],
     title: {
       en: 'Cleaning Services App',
       es: 'Cleaning Services App',

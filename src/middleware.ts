@@ -24,6 +24,7 @@ function hasSegmentPrefix(pathname: string, segment: string): boolean {
  * Preserves SEO equity from old indexed URLs.
  */
 const renamedPaths: Record<string, string> = {
+  '/pricing': '/services',
   '/services/ui-ux-audit': '/services/ux-audit',
   '/services/ux-research-wireframing': '/services/ux-strategy',
 }
