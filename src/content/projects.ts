@@ -3,7 +3,8 @@ import type { ImageAsset, Localized, Project } from './types'
 /**
  * Case studies.
  *
- * ⚠️  **Every project here is self-initiated concept work.** That is stated on
+ * ⚠️  **Every project here is self-initiated: concept work or an own product.**
+ * That is stated on
  * each page in the `Type` meta row, and it constrains the copy: there is no
  * client, no brief someone else wrote, no launch and therefore no result. So
  * nothing below claims a conversion lift, a research finding or a stakeholder.
@@ -41,13 +42,606 @@ const PHONE_SLIM = 'aspect-[818/1457]'
 const EXPENZA_PHONE = 'aspect-[1133/2049]'
 const EXPENZA_WIDE = 'aspect-[2400/1400]'
 const SQUARE = 'aspect-square'
+const TRUEFIT_PHONE = 'aspect-[1046/1942]'
+const TRUEFIT_ROCKS = 'aspect-[4/3]'
+const TRUEFIT_LOW_ANGLE = 'aspect-[2400/1600]'
 const LANDSCAPE = 'aspect-[4/3]'
 
-function shot(slug: string, file: string, alt: Localized<string>): ImageAsset {
-  return { src: `/images/work/${slug}/${file}.png`, alt }
+function shot(
+  slug: string,
+  file: string,
+  alt: Localized<string>,
+  ext: 'png' | 'jpg' = 'png',
+): ImageAsset {
+  return { src: `/images/work/${slug}/${file}.${ext}`, alt }
 }
 
 export const projects: Project[] = [
+  {
+    slug: 'truefit',
+    title: {
+      en: 'TrueFit',
+      es: 'TrueFit',
+      fr: 'TrueFit',
+    },
+    discipline: {
+      en: 'Tailor shop management app UI/UX',
+      es: 'Diseño UI/UX de app de gestión para sastrerías',
+      fr: 'UI/UX d\'application de gestion pour ateliers de couture',
+    },
+    year: '2026',
+    updated: '2026-12-07',
+    tags: [
+      'uxui',
+    ],
+    summary: {
+      en: 'TrueFit is a mobile app for tailor shops that replaces the measurement notebook, order register and bill book: client measurements, stitching orders, delivery dates, cash and UPI payments and staff work in one offline-first app.',
+      es: 'TrueFit es una app móvil para sastrerías que sustituye la libreta de medidas, el registro de pedidos y el talonario: medidas de clientes, encargos de confección, fechas de entrega, pagos en efectivo y UPI y trabajo del personal en una sola app que funciona sin conexión.',
+      fr: 'TrueFit est une application mobile pour ateliers de couture qui remplace le carnet de mesures, le registre des commandes et le facturier : mesures des clients, commandes, dates de livraison, paiements en espèces et UPI et travail de l\'équipe dans une seule application utilisable hors ligne.',
+    },
+    metaDescription: {
+      en: 'Case study: TrueFit, a tailor shop management app for measurements, orders and payments. UI/UX design and React Native build by Harsh Vaghela.',
+      es: 'Caso de estudio: TrueFit, app de gestión para sastrerías con medidas, pedidos y pagos. Diseño UI/UX y desarrollo en React Native por Harsh Vaghela.',
+      fr: 'Étude de cas : TrueFit, application pour ateliers de couture (mesures, commandes, paiements). Design UI/UX et développement React Native par Harsh Vaghela.',
+    },
+    thumbnail: shot('truefit', 'cover', {
+        en: 'TrueFit tailor shop management app: orders, home dashboard and revenue screens',
+        es: 'App TrueFit para sastrerías: pantallas de pedidos, inicio e ingresos',
+        fr: 'Application TrueFit pour ateliers de couture : commandes, accueil et revenus',
+      }),
+    hero: shot('truefit', 'cover', {
+        en: 'Three TrueFit Android screens showing the order list, home dashboard and revenue summary',
+        es: 'Tres pantallas Android de TrueFit con la lista de pedidos, el inicio y el resumen de ingresos',
+        fr: 'Trois écrans Android de TrueFit : liste des commandes, accueil et résumé des revenus',
+      }),
+    meta: [
+      {
+        label: {
+          en: 'Type',
+          es: 'Tipo',
+          fr: 'Type',
+        },
+        value: {
+          en: 'Own product, in early access',
+          es: 'Producto propio, en acceso anticipado',
+          fr: 'Produit personnel, en accès anticipé',
+        },
+      },
+      {
+        label: {
+          en: 'Role',
+          es: 'Rol',
+          fr: 'Rôle',
+        },
+        value: {
+          en: 'Product design and development',
+          es: 'Diseño y desarrollo de producto',
+          fr: 'Design et développement produit',
+        },
+      },
+      {
+        label: {
+          en: 'Platform',
+          es: 'Plataforma',
+          fr: 'Plateforme',
+        },
+        value: {
+          en: 'Android (React Native and Expo)',
+          es: 'Android (React Native y Expo)',
+          fr: 'Android (React Native et Expo)',
+        },
+      },
+      {
+        label: {
+          en: 'Tools',
+          es: 'Herramientas',
+          fr: 'Outils',
+        },
+        value: {
+          en: 'React Native, TypeScript, Supabase, SQLite',
+          es: 'React Native, TypeScript, Supabase, SQLite',
+          fr: 'React Native, TypeScript, Supabase, SQLite',
+        },
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: 'A shop that runs on three paper books',
+          es: 'Un taller que funciona con tres libretas',
+          fr: 'Un atelier qui tourne avec trois carnets',
+        },
+        paragraphs: {
+          en: [
+            'A tailor shop usually keeps measurements in one notebook, orders in a register and money in a bill book. Answering "is my shirt ready, and how much is left to pay?" means checking all three.',
+            'TrueFit puts them on one record. The home screen shows the orders and revenue for the day, a client search by name or phone, today\'s deliveries and one large New Order button, because that is what a shop owner does while a customer is standing at the counter.',
+          ],
+          es: [
+            'Una sastrería suele guardar las medidas en una libreta, los pedidos en un registro y el dinero en un talonario. Responder «¿está lista mi camisa y cuánto falta por pagar?» obliga a revisar los tres.',
+            'TrueFit los reúne en un solo registro. La pantalla de inicio muestra los pedidos e ingresos del día, la búsqueda de clientes por nombre o teléfono, las entregas de hoy y un gran botón de nuevo pedido, porque eso es lo que se hace con un cliente esperando en el mostrador.',
+          ],
+          fr: [
+            'Un atelier de couture note généralement les mesures dans un carnet, les commandes dans un registre et l\'argent dans un facturier. Répondre à « ma chemise est-elle prête, et combien reste-t-il à payer ? » oblige à consulter les trois.',
+            'TrueFit les réunit sur une seule fiche. L\'écran d\'accueil affiche les commandes et revenus du jour, la recherche de clients par nom ou téléphone, les livraisons du jour et un grand bouton de nouvelle commande, car c\'est le geste à faire quand un client attend au comptoir.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'A new order in three short steps',
+          es: 'Un pedido nuevo en tres pasos cortos',
+          fr: 'Une nouvelle commande en trois étapes courtes',
+        },
+        paragraphs: {
+          en: [
+            'Order entry is split into three screens: who and what, then measurements and photos, then delivery and payment. The first asks only for the customer, shirt, pant or both, and the number of pieces, with segmented buttons and a stepper instead of typing.',
+            'The app suggests a delivery date from the number of garments and the assigned tailor\'s open orders, skipping Sundays. It is always a suggestion that can be changed. In the order list, a coloured status and the exact balance left sit on each row, so nothing has to be opened to find who still owes money.',
+          ],
+          es: [
+            'El alta de pedidos se divide en tres pantallas: quién y qué, medidas y fotos, y entrega y pago. La primera solo pide el cliente, camisa, pantalón o ambos, y el número de prendas, con botones segmentados y un contador en lugar de teclado.',
+            'La app sugiere una fecha de entrega según el número de prendas y los pedidos abiertos del sastre asignado, saltando los domingos. Siempre es una sugerencia que se puede cambiar. En la lista, cada fila muestra el estado en color y el saldo exacto pendiente, sin tener que abrir nada.',
+          ],
+          fr: [
+            'La saisie est répartie sur trois écrans : qui et quoi, puis mesures et photos, puis livraison et paiement. Le premier ne demande que le client, chemise, pantalon ou les deux, et le nombre de pièces, avec des boutons segmentés et un compteur plutôt que le clavier.',
+            'L\'application propose une date de livraison selon le nombre de vêtements et les commandes en cours du tailleur désigné, en sautant les dimanches. Elle reste modifiable. Dans la liste, chaque ligne affiche un statut coloré et le solde exact restant, sans rien ouvrir.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Money you can read at a glance',
+          es: 'Dinero que se lee de un vistazo',
+          fr: 'L\'argent lisible d\'un coup d\'œil',
+        },
+        paragraphs: {
+          en: [
+            'Tailoring is often paid in parts: an advance at order time and the rest at pickup. Each order shows total, paid, balance due and payment mode, with an Add payment button next to the balance.',
+            'The revenue screen counts only payments actually received, subtracts staff piece-work cost to show net earnings, and lists what customers still owe as its own line. Pending payments also appear as reminders, and WhatsApp messages for order-ready, bill and payment-due are prepared from the app.',
+          ],
+          es: [
+            'La confección suele pagarse por partes: un anticipo al encargar y el resto al recoger. Cada pedido muestra total, pagado, saldo y forma de pago, con un botón para añadir pago junto al saldo.',
+            'La pantalla de ingresos cuenta solo los pagos realmente recibidos, resta el coste del trabajo a destajo para mostrar la ganancia neta y deja la deuda de clientes en una línea propia. Los pagos pendientes aparecen también como recordatorios, y la app prepara mensajes de WhatsApp de pedido listo, factura y pago pendiente.',
+          ],
+          fr: [
+            'La couture se paie souvent en plusieurs fois : un acompte à la commande, le solde au retrait. Chaque commande affiche total, payé, reste dû et mode de paiement, avec un bouton d\'ajout de paiement à côté du solde.',
+            'L\'écran des revenus ne compte que les paiements réellement reçus, déduit le coût du travail à la pièce pour afficher le bénéfice net et isole les sommes encore dues. Les paiements en attente apparaissent aussi en rappels, et l\'application prépare les messages WhatsApp : commande prête, facture et relance.',
+          ],
+        },
+      },
+      {
+        heading: {
+          en: 'Offline first, in three languages',
+          es: 'Primero sin conexión, en tres idiomas',
+          fr: 'Hors ligne d\'abord, en trois langues',
+        },
+        paragraphs: {
+          en: [
+            'A shop cannot stop taking orders when the network drops. Clients, orders, measurements, bills, payments and staff work are read from a local SQLite database, and changes are queued and synced to Supabase when the connection returns.',
+            'The interface is available in English, Hindi and Gujarati, with light and dark themes, and measurement fields can be defined by each shop rather than fixed by the app.',
+          ],
+          es: [
+            'Un taller no puede dejar de tomar pedidos cuando cae la red. Clientes, pedidos, medidas, facturas, pagos y trabajo del personal se leen de una base de datos SQLite local, y los cambios se ponen en cola y se sincronizan con Supabase al volver la conexión.',
+            'La interfaz está en inglés, hindi y guyaratí, con temas claro y oscuro, y cada taller define sus propios campos de medidas.',
+          ],
+          fr: [
+            'Un atelier ne peut pas cesser de prendre des commandes quand le réseau tombe. Clients, commandes, mesures, factures, paiements et travail de l\'équipe sont lus dans une base SQLite locale ; les modifications sont mises en file puis synchronisées avec Supabase au retour de la connexion.',
+            'L\'interface existe en anglais, hindi et gujarati, avec thèmes clair et sombre, et chaque atelier définit ses propres champs de mesure.',
+          ],
+        },
+      },
+    ],
+    gallery: [
+      {
+        image: shot('truefit', 'home', {
+        en: 'TrueFit home screen with daily orders and revenue, a New Order button, top clients and today\'s deliveries',
+        es: 'Inicio de TrueFit con pedidos e ingresos del día, botón de nuevo pedido y clientes principales',
+        fr: 'Accueil TrueFit avec commandes et revenus du jour, bouton de nouvelle commande et meilleurs clients',
+      }),
+        span: 'third',
+        aspect: TRUEFIT_PHONE,
+      },
+      {
+        image: shot('truefit', 'new-order', {
+        en: 'TrueFit new order step 1 of 3 with customer, garment type and number of pieces',
+        es: 'Paso 1 de 3 de un pedido nuevo con cliente, tipo de prenda y número de piezas',
+        fr: 'Étape 1 sur 3 d\'une commande : client, type de vêtement et nombre de pièces',
+      }),
+        span: 'third',
+        aspect: TRUEFIT_PHONE,
+      },
+      {
+        image: shot('truefit', 'orders', {
+        en: 'TrueFit order list with delivery dates, balance left and paid, partial or unpaid status',
+        es: 'Lista de pedidos con fechas de entrega, saldo pendiente y estado de pago',
+        fr: 'Liste des commandes avec dates de livraison, solde restant et statut de paiement',
+      }),
+        span: 'third',
+        aspect: TRUEFIT_PHONE,
+      },
+      {
+        image: shot('truefit', 'order-detail', {
+        en: 'TrueFit order detail with assigned tailor, total, paid amount, balance due and Add payment button',
+        es: 'Detalle de pedido con sastre asignado, total, pagado, saldo y botón para añadir pago',
+        fr: 'Détail d\'une commande avec tailleur désigné, total, montant payé, reste dû et ajout de paiement',
+      }),
+        span: 'third',
+        aspect: TRUEFIT_PHONE,
+      },
+      {
+        image: shot('truefit', 'reminders', {
+        en: 'TrueFit notifications with pending payment reminders and order-ready messages',
+        es: 'Notificaciones con recordatorios de pagos pendientes y avisos de pedido listo',
+        fr: 'Notifications avec rappels de paiement et avis de commande prête',
+      }),
+        span: 'third',
+        aspect: TRUEFIT_PHONE,
+      },
+      {
+        image: shot('truefit', 'revenue', {
+        en: 'TrueFit revenue screen with payments received, staff piece-work cost, net earnings and outstanding amount',
+        es: 'Pantalla de ingresos con pagos recibidos, coste de personal, ganancia neta y deuda pendiente',
+        fr: 'Écran des revenus avec paiements reçus, coût du travail à la pièce, bénéfice net et impayés',
+      }),
+        span: 'third',
+        aspect: TRUEFIT_PHONE,
+      },
+    ],
+    outcome: {
+      heading: {
+        en: 'Where it stands',
+        es: 'En qué punto está',
+        fr: 'Où en est le projet',
+      },
+      paragraphs: {
+        en: [
+          'A working Android app covering clients, measurements, orders, billing, staff wages and revenue. Its marketing website has a separate case study. It is in early access, so this page claims no user numbers or business results. Screenshots use sample data.',
+          'A Gujarati voice assistant for taking orders was prototyped and is currently paused: the app shows it as coming soon.',
+        ],
+        es: [
+          'Una app Android funcional que cubre clientes, medidas, pedidos, facturación, sueldos y ingresos. Su web tiene un caso de estudio aparte. Está en acceso anticipado, así que esta página no afirma cifras de usuarios ni resultados. Las capturas usan datos de ejemplo.',
+          'Se creó un prototipo de asistente de voz en guyaratí para tomar pedidos; ahora está en pausa y la app lo muestra como próximamente.',
+        ],
+        fr: [
+          'Une application Android fonctionnelle couvrant clients, mesures, commandes, facturation, salaires et revenus. Son site a sa propre étude de cas. Elle est en accès anticipé : cette page n\'annonce aucun chiffre d\'utilisateurs ni résultat commercial. Les captures utilisent des données d\'exemple.',
+          'Un assistant vocal en gujarati pour la prise de commandes a été prototypé ; il est en pause et l\'application l\'annonce comme prochainement disponible.',
+        ],
+      },
+    },
+    faqs: [
+      {
+        question: {
+          en: 'What is TrueFit?',
+          es: '¿Qué es TrueFit?',
+          fr: 'Qu\'est-ce que TrueFit ?',
+        },
+        answer: {
+          en: 'TrueFit is an Android app for tailor shops that manages client measurements, stitching orders, delivery dates, payments, staff work and revenue.',
+          es: 'TrueFit es una app Android para sastrerías que gestiona medidas de clientes, pedidos, fechas de entrega, pagos, trabajo del personal e ingresos.',
+          fr: 'TrueFit est une application Android pour ateliers de couture qui gère mesures, commandes, dates de livraison, paiements, travail de l\'équipe et revenus.',
+        },
+      },
+      {
+        question: {
+          en: 'Who designed and built TrueFit?',
+          es: '¿Quién diseñó y desarrolló TrueFit?',
+          fr: 'Qui a conçu et développé TrueFit ?',
+        },
+        answer: {
+          en: 'Harsh Vaghela, a UI/UX and product designer in Ahmedabad, India, designed and developed TrueFit.',
+          es: 'Harsh Vaghela, diseñador UI/UX y de producto en Ahmedabad, India, diseñó y desarrolló TrueFit.',
+          fr: 'Harsh Vaghela, designer UI/UX et produit à Ahmedabad, en Inde, a conçu et développé TrueFit.',
+        },
+      },
+      {
+        question: {
+          en: 'Does TrueFit work without internet?',
+          es: '¿TrueFit funciona sin internet?',
+          fr: 'TrueFit fonctionne-t-il sans internet ?',
+        },
+        answer: {
+          en: 'Yes. Day-to-day records are stored on the phone and synced to the cloud when a connection is available.',
+          es: 'Sí. Los registros del día a día se guardan en el teléfono y se sincronizan con la nube cuando hay conexión.',
+          fr: 'Oui. Les données du quotidien sont stockées sur le téléphone et synchronisées avec le cloud dès qu\'une connexion est disponible.',
+        },
+      },
+      {
+        question: {
+          en: 'What technology is TrueFit built with?',
+          es: '¿Con qué tecnología está hecho TrueFit?',
+          fr: 'Avec quelles technologies TrueFit est-il construit ?',
+        },
+        answer: {
+          en: 'React Native with Expo and TypeScript, a local SQLite database for offline use, and Supabase for accounts and cloud sync.',
+          es: 'React Native con Expo y TypeScript, una base de datos SQLite local para el uso sin conexión y Supabase para cuentas y sincronización.',
+          fr: 'React Native avec Expo et TypeScript, une base SQLite locale pour le hors-ligne et Supabase pour les comptes et la synchronisation.',
+        },
+      },
+    ],
+    relatedArticles: [
+      'ui-design-mistakes',
+      'design-system-in-figma',
+      'figma-to-react-handoff',
+    ],
+  },
+  {
+    slug: 'truefit-website',
+    title: {
+      en: 'TrueFit Website',
+      es: 'Web de TrueFit',
+      fr: 'Site TrueFit',
+    },
+    discipline: {
+      en: 'SaaS product website design and development',
+      es: 'Diseño y desarrollo de web de producto SaaS',
+      fr: 'Design et développement de site produit SaaS',
+    },
+    year: '2026',
+    updated: '2026-12-07',
+    tags: [
+      'website',
+    ],
+    summary: {
+      en: 'The marketing website for TrueFit, a tailor shop management app: a static Next.js site with feature, pricing and FAQ pages, an early-access waitlist and structured content for search engines and AI assistants.',
+      es: 'La web de TrueFit, una app de gestión para sastrerías: un sitio estático en Next.js con páginas de funciones, precios y preguntas, lista de espera de acceso anticipado y contenido estructurado para buscadores y asistentes de IA.',
+      fr: 'Le site de TrueFit, une application de gestion pour ateliers de couture : un site statique Next.js avec pages fonctionnalités, tarifs et FAQ, liste d\'attente et contenu structuré pour les moteurs de recherche et assistants IA.',
+    },
+    metaDescription: {
+      en: 'Case study: the TrueFit product website, designed and built in Next.js with a waitlist, feature pages and SEO structured data, by Harsh Vaghela.',
+      es: 'Caso de estudio: la web de producto TrueFit, diseñada y desarrollada en Next.js con lista de espera, páginas de funciones y datos estructurados SEO.',
+      fr: 'Étude de cas : le site produit TrueFit, conçu et développé en Next.js avec liste d\'attente, pages fonctionnalités et données structurées SEO.',
+    },
+    thumbnail: shot(
+      'truefit-website',
+      'macbook-pedestal',
+      {
+        en: 'TrueFit website home page on a MacBook resting on a stone pedestal',
+        es: 'Portada de la web de TrueFit en un MacBook sobre un pedestal de piedra',
+        fr: 'Accueil du site TrueFit sur un MacBook posé sur un socle de pierre',
+      },
+      'jpg',
+    ),
+    hero: shot(
+      'truefit-website',
+      'macbook-pedestal',
+      {
+        en: 'TrueFit website home page on a MacBook resting on a stone pedestal',
+        es: 'Portada de la web de TrueFit en un MacBook sobre un pedestal de piedra',
+        fr: 'Accueil du site TrueFit sur un MacBook posé sur un socle de pierre',
+      },
+      'jpg',
+    ),
+    meta: [
+      {
+        label: {
+          en: 'Type',
+          es: 'Tipo',
+          fr: 'Type',
+        },
+        value: {
+          en: 'Website for an own product',
+          es: 'Web de un producto propio',
+          fr: 'Site d’un produit personnel',
+        },
+      },
+      {
+        label: {
+          en: 'Role',
+          es: 'Rol',
+          fr: 'Rôle',
+        },
+        value: {
+          en: 'Design and front-end development',
+          es: 'Diseño y desarrollo front-end',
+          fr: 'Design et développement front-end',
+        },
+      },
+      {
+        label: {
+          en: 'Platform',
+          es: 'Plataforma',
+          fr: 'Plateforme',
+        },
+        value: {
+          en: 'Responsive web',
+          es: 'Web responsive',
+          fr: 'Web responsive',
+        },
+      },
+      {
+        label: {
+          en: 'Tools',
+          es: 'Herramientas',
+          fr: 'Outils',
+        },
+        value: {
+          en: 'Next.js, Tailwind CSS, Supabase',
+          es: 'Next.js, Tailwind CSS, Supabase',
+          fr: 'Next.js, Tailwind CSS, Supabase',
+        },
+      },
+    ],
+    sections: [
+      {
+        galleryCount: 1,
+        heading: {
+          en: 'Say what it is, then ask',
+          es: 'Decir qué es y luego pedir',
+          fr: 'Dire ce que c’est, puis demander',
+        },
+        paragraphs: {
+          en: [
+            'A tailor deciding whether to try a new app needs to know what it does before anything else. The headline says it in plain words, the line under it lists measurements, orders, payments and WhatsApp updates, and the waitlist form follows immediately.',
+            'The form accepts an email address or a WhatsApp number, because many shop owners are easier to reach on WhatsApp. Three short facts sit under it: free during early access, works without internet, and available in English, Hindi and Gujarati.',
+          ],
+          es: [
+            'Un sastre que valora probar una app necesita saber primero qué hace. El titular lo dice con palabras sencillas, la línea siguiente enumera medidas, pedidos, pagos y avisos por WhatsApp, y justo después llega la lista de espera.',
+            'El formulario acepta un correo o un número de WhatsApp, porque a muchos comerciantes se les localiza mejor por WhatsApp. Debajo hay tres datos: gratis en acceso anticipado, funciona sin internet y está en inglés, hindi y guyaratí.',
+          ],
+          fr: [
+            'Un tailleur qui envisage une nouvelle application veut d\'abord savoir ce qu\'elle fait. Le titre le dit simplement, la ligne suivante cite mesures, commandes, paiements et messages WhatsApp, puis vient la liste d\'attente.',
+            'Le formulaire accepte un e-mail ou un numéro WhatsApp, car beaucoup de commerçants sont plus faciles à joindre ainsi. Trois faits suivent : gratuit en accès anticipé, utilisable sans internet, en anglais, hindi et gujarati.',
+          ],
+        },
+      },
+      {
+        galleryCount: 1,
+        heading: {
+          en: 'One page for each job',
+          es: 'Una página por tarea',
+          fr: 'Une page par tâche',
+        },
+        paragraphs: {
+          en: [
+            'Measurements, orders, billing, reminders, staff and revenue each get their own page, with a headline written around the shop owner’s problem, such as knowing who has paid and who still owes.',
+            'Each page shows a phone mockup drawn in HTML instead of an exported image, so it stays sharp at any size and adds no image download. The names and amounts in the mockups are made up.',
+          ],
+          es: [
+            'Medidas, pedidos, facturación, recordatorios, personal e ingresos tienen su propia página, con un titular centrado en el problema del comerciante, como saber quién ha pagado y quién debe.',
+            'Cada página muestra una maqueta de móvil dibujada en HTML en vez de una imagen exportada: se ve nítida a cualquier tamaño y no añade descargas. Los nombres e importes son inventados.',
+          ],
+          fr: [
+            'Mesures, commandes, facturation, rappels, équipe et revenus ont chacun leur page, avec un titre centré sur le problème du commerçant, comme savoir qui a payé et qui doit encore.',
+            'Chaque page montre une maquette de téléphone dessinée en HTML plutôt qu\'une image exportée : elle reste nette et n\'ajoute aucun téléchargement. Les noms et montants sont fictifs.',
+          ],
+        },
+      },
+      {
+        galleryCount: 0,
+        heading: {
+          en: 'Answers before sign-up',
+          es: 'Respuestas antes de apuntarse',
+          fr: 'Des réponses avant l\'inscription',
+        },
+        paragraphs: {
+          en: [
+            'Pricing is one card that says what it costs today, nothing during early access, and lists what is included. The FAQ page groups questions by topic: the product, using the app, data and privacy, and price and access.',
+            'The pages publish no ratings, reviews or user counts, because there are none to report yet.',
+          ],
+          es: [
+            'Los precios son una sola tarjeta que dice lo que cuesta hoy, nada durante el acceso anticipado, y lo que incluye. Las preguntas frecuentes se agrupan por tema: producto, uso, datos y privacidad, y precio y acceso.',
+            'La web no publica valoraciones, reseñas ni cifras de usuarios, porque aún no hay ninguna que contar.',
+          ],
+          fr: [
+            'La page tarifs tient en une carte : le prix actuel, nul pendant l\'accès anticipé, et ce qui est inclus. La FAQ regroupe les questions par thème : produit, utilisation, données et confidentialité, prix et accès.',
+            'Le site n\'affiche ni notes, ni avis, ni nombre d\'utilisateurs, faute de chiffres réels à publier.',
+          ],
+        },
+      },
+      {
+        galleryCount: 0,
+        heading: {
+          en: 'Built to be read by search engines and AI',
+          es: 'Pensada para buscadores e IA',
+          fr: 'Conçu pour les moteurs et les IA',
+        },
+        paragraphs: {
+          en: [
+            'All copy lives in one file that feeds the pages, the FAQ structured data, the sitemap and llms.txt, so a fact is changed in one place. Every page is static, with its own title, description, canonical URL and social card.',
+            'The site marks itself as not to be indexed until the real domain is configured, so a preview copy does not appear in Google. Waitlist entries are saved to a Supabase table that visitors can add to but cannot read.',
+          ],
+          es: [
+            'Todo el texto está en un archivo que alimenta las páginas, los datos estructurados de preguntas, el sitemap y llms.txt, así que un dato se cambia en un solo sitio. Cada página es estática, con título, descripción, URL canónica y tarjeta social propios.',
+            'El sitio pide no ser indexado hasta que se configura el dominio real, para que una copia de prueba no salga en Google. La lista de espera se guarda en una tabla de Supabase donde los visitantes pueden escribir pero no leer.',
+          ],
+          fr: [
+            'Tous les textes sont dans un seul fichier qui alimente les pages, les données structurées de la FAQ, le sitemap et llms.txt. Chaque page est statique, avec son titre, sa description, son URL canonique et sa carte sociale.',
+            'Le site demande à ne pas être indexé tant que le vrai domaine n\'est pas configuré, pour qu\'une version de test n\'apparaisse pas dans Google. La liste d\'attente est enregistrée dans une table Supabase où les visiteurs peuvent écrire mais pas lire.',
+          ],
+        },
+      },
+    ],
+    gallery: [
+      {
+        image: shot(
+          'truefit-website',
+          'macbook-rocks',
+          {
+            en: 'TrueFit website reminders section on a MacBook on dark rocks, showing what is due and pending payments',
+            es: 'Sección de recordatorios de la web en un MacBook sobre rocas, con entregas y pagos pendientes',
+            fr: 'Section rappels du site sur un MacBook posé sur des rochers, avec échéances et paiements en attente',
+          },
+          'jpg',
+        ),
+        span: 'full',
+        aspect: TRUEFIT_ROCKS,
+      },
+      {
+        image: shot(
+          'truefit-website',
+          'macbook-features',
+          {
+            en: 'TrueFit website features section on a MacBook seen from below, with cards for measurements, orders and billing',
+            es: 'Sección de funciones en un MacBook visto desde abajo, con tarjetas de medidas, pedidos y facturación',
+            fr: 'Section fonctionnalités sur un MacBook vu en contre-plongée, avec cartes mesures, commandes et facturation',
+          },
+          'jpg',
+        ),
+        span: 'full',
+        aspect: TRUEFIT_LOW_ANGLE,
+      },
+    ],
+    outcome: {
+      heading: {
+        en: 'Where it stands',
+        es: 'En qué punto está',
+        fr: 'Où en est le projet',
+      },
+      paragraphs: {
+        en: [
+          'A complete multi-page website with home, six feature pages, pricing, FAQ, privacy and terms. The app it promotes is in early access, so this page claims no traffic, rankings or sign-up numbers. The app itself has a separate case study.',
+        ],
+        es: [
+          'Un sitio completo con portada, seis páginas de funciones, precios, preguntas, privacidad y términos. La app está en acceso anticipado, así que no se afirman cifras de tráfico, posiciones ni registros. La app tiene su propio caso de estudio.',
+        ],
+        fr: [
+          'Un site complet : accueil, six pages fonctionnalités, tarifs, FAQ, confidentialité et conditions. L\'application étant en accès anticipé, aucun chiffre de trafic, de classement ou d\'inscriptions n\'est avancé. Elle a sa propre étude de cas.',
+        ],
+      },
+    },
+    faqs: [
+      {
+        question: {
+          en: 'Who designed and built the TrueFit website?',
+          es: '¿Quién diseñó y desarrolló la web de TrueFit?',
+          fr: 'Qui a conçu et développé le site TrueFit ?',
+        },
+        answer: {
+          en: 'Harsh Vaghela, a UI/UX designer and front-end developer in Ahmedabad, India.',
+          es: 'Harsh Vaghela, diseñador UI/UX y desarrollador front-end en Ahmedabad, India.',
+          fr: 'Harsh Vaghela, designer UI/UX et développeur front-end à Ahmedabad, en Inde.',
+        },
+      },
+      {
+        question: {
+          en: 'What is the TrueFit website built with?',
+          es: '¿Con qué está hecha la web de TrueFit?',
+          fr: 'Avec quoi le site TrueFit est-il construit ?',
+        },
+        answer: {
+          en: 'Next.js with Tailwind CSS, generated as static pages, with Supabase storing the waitlist.',
+          es: 'Next.js con Tailwind CSS, en páginas estáticas, con Supabase para la lista de espera.',
+          fr: 'Next.js et Tailwind CSS en pages statiques, avec Supabase pour la liste d\'attente.',
+        },
+      },
+      {
+        question: {
+          en: 'How is the website prepared for search and AI assistants?',
+          es: '¿Cómo está preparada la web para buscadores y asistentes de IA?',
+          fr: 'Comment le site est-il préparé pour la recherche et les IA ?',
+        },
+        answer: {
+          en: 'Each page has its own metadata and canonical URL, with structured data, a sitemap and llms.txt files generated from the same content as the pages.',
+          es: 'Cada página tiene metadatos y URL canónica propios, con datos estructurados, sitemap y archivos llms.txt generados del mismo contenido.',
+          fr: 'Chaque page a ses métadonnées et son URL canonique, avec données structurées, sitemap et fichiers llms.txt issus du même contenu.',
+        },
+      },
+    ],
+    relatedArticles: [
+      'figma-to-react-handoff',
+      'core-web-vitals-2026',
+      'ai-coding-tools-client-projects',
+    ],
+  },
   {
     slug: 'expenza',
     title: { en: 'Expenza', es: 'Expenza', fr: 'Expenza' },

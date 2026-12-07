@@ -78,7 +78,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .filter((project) => !project.upcoming)
       .map((project) => ({
         path: `/work/${project.slug}`,
-        lastModified: contentUpdated,
+        lastModified: project.updated
+          ? new Date(project.updated)
+          : contentUpdated,
         priority: 0.7,
       })),
     ...articles.map((article) => ({

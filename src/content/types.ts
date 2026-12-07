@@ -40,6 +40,8 @@ export type ImageAsset = {
 export type ProjectTag = 'uxui' | 'branding' | 'website'
 
 export type ProjectSection = {
+  /** Gallery images shown under this section. Defaults to three. */
+  galleryCount?: number
   heading: Localized<string>
   paragraphs: Localized<string[]>
 }
@@ -99,6 +101,12 @@ export type Project = {
    * the pages that get the most.
    */
   relatedArticles?: string[]
+  /** Search-result description; falls back to `summary`. */
+  metaDescription?: Localized<string>
+  /** Last real edit (YYYY-MM-DD); falls back to `site.contentUpdated`. */
+  updated?: string
+  /** Rendered on the page and emitted as `FAQPage` markup. */
+  faqs?: { question: Localized<string>; answer: Localized<string> }[]
 }
 
 export type Article = {

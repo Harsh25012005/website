@@ -347,6 +347,7 @@ export function projectSchema(project: Project, locale: Locale): JsonLdNode {
     copyrightHolder: personRef,
     inLanguage: locale,
     temporalCoverage: project.year,
+    ...(project.updated ? { dateModified: project.updated } : {}),
     keywords: project.discipline[locale]
       .split(',')
       .map((value) => value.trim())

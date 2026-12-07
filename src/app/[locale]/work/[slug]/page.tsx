@@ -16,6 +16,7 @@ import {
   breadcrumbSchema,
   projectSchema,
   webPageSchema,
+  faqSchema,
 } from '@/lib/schema'
 import { cn } from '@/lib/cn'
 
@@ -39,7 +40,7 @@ export async function generateMetadata({ params }: PageProps) {
     // it with the discipline gives the title a phrase with actual demand behind
     // it while keeping the case study identifiable.
     title: `${project.title[locale]}: ${project.discipline[locale]} case study`,
-    description: project.summary[locale],
+    description: (project.metaDescription ?? project.summary)[locale],
     image: project.hero.src,
     imageAlt: project.hero.alt[locale],
     keywords: [
@@ -59,6 +60,11 @@ export default async function ProjectPage({ params }: PageProps) {
 
   const dictionary = getDictionary(locale)
   const related = getRelatedProjects(slug)
+  /** Index of the first gallery image belonging to a section. */
+  const galleryStart = (sectionIndex: number) =>
+    project.sections
+      .slice(0, sectionIndex)
+      .reduce((total, section) => total + (section.galleryCount ?? 3), 0)
 
   // Filtered rather than asserted: a slug removed from `articles.ts` would
   // otherwise render a heading above an empty list. The content test catches
@@ -82,6 +88,16 @@ export default async function ProjectPage({ params }: PageProps) {
             { name: 'Work', path: '/work' },
             { name: project.title[locale], path: `/work/${slug}` },
           ]),
+          ...(project.faqs
+            ? [
+                faqSchema(
+                  project.faqs.map((faq) => ({
+                    question: faq.question[locale],
+                    answer: faq.answer[locale],
+                  })),
+                ),
+              ]
+            : []),
         )}
       />
 
@@ -187,10 +203,10 @@ export default async function ProjectPage({ params }: PageProps) {
             <div className="mt-12 grid grid-cols-12 gap-4 md:mt-16 md:gap-x-8 md:gap-y-12">
               {project.gallery
                 .slice(
-                  sectionIndex * 3,
+                  galleryStart(sectionIndex),
                   sectionIndex === project.sections.length - 1
                     ? undefined
-                    : (sectionIndex + 1) * 3,
+                    : galleryStart(sectionIndex + 1),
                 )
                 .map((item) => (
                   <Reveal
@@ -273,6 +289,41 @@ export default async function ProjectPage({ params }: PageProps) {
           </Reveal>
         </div>
       </section>
+
+      {/* Answers are in the HTML whether or not a row is open, so crawlers and
+          answer engines read the same text a visitor does. */}
+      {project.faqs ? (
+        <section className="border-t border-[var(--color-border)] px-5 py-16 md:px-10 md:py-24">
+          <div className="shell">
+            <h2 className="font-serif text-[clamp(32px,4.5vw,56px)] leading-[1.05] font-light tracking-[-0.03em]">
+              {dictionary.common.commonQuestions}
+            </h2>
+            <div className="mt-12 border-t border-[var(--color-border)]">
+              {project.faqs.map((faq) => (
+                <details
+                  key={faq.question[locale]}
+                  className="group border-b border-[var(--color-border)]"
+                >
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 text-[1.0625rem] leading-[1.4] md:text-[1.1875rem] [&::-webkit-details-marker]:hidden">
+                    <h3 className="max-w-[46ch] font-normal">
+                      {faq.question[locale]}
+                    </h3>
+                    <span
+                      aria-hidden
+                      className="shrink-0 text-[var(--color-text-muted)] transition-transform duration-300 group-open:rotate-45"
+                    >
+                      +
+                    </span>
+                  </summary>
+                  <p className="max-w-[62ch] pb-6 text-[15px] leading-[1.6] text-[var(--color-text-muted)] md:text-[1.0625rem]">
+                    {faq.answer[locale]}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       {/* The return leg of the internal link graph. `/services` sends equity
           into case studies; without this a case study is where it stops. */}

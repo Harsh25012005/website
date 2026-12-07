@@ -159,7 +159,7 @@ export const services: Service[] = [
         },
       },
     ],
-    relatedProjects: ['stayease', 'ai-agent-landing'],
+    relatedProjects: ['truefit-website', 'stayease', 'ai-agent-landing'],
   },
   {
     slug: 'design-systems',
@@ -427,7 +427,7 @@ export const services: Service[] = [
         },
       },
     ],
-    relatedProjects: ['expenza', 'zenith', 'crave', 'cleaning-services-app'],
+    relatedProjects: ['truefit', 'expenza', 'zenith', 'crave', 'cleaning-services-app'],
   },
   {
     slug: 'saas-product-design',
@@ -1025,7 +1025,7 @@ export const services: Service[] = [
         },
       },
     ],
-    relatedProjects: ['zenith', 'expenza'],
+    relatedProjects: ['truefit', 'zenith', 'expenza'],
   },
   {
     slug: 'ui-design-for-conversion',
@@ -1824,7 +1824,7 @@ export const services: Service[] = [
         },
       },
     ],
-    relatedProjects: ['ai-agent-landing', 'stayease'],
+    relatedProjects: ['truefit-website', 'ai-agent-landing', 'stayease'],
   },
   {
     slug: 'website-redesign',
@@ -2444,7 +2444,7 @@ export const services: Service[] = [
         },
       },
     ],
-    relatedProjects: ['ai-agent-landing', 'zenith'],
+    relatedProjects: ['truefit', 'ai-agent-landing', 'zenith'],
   },
 ]
 

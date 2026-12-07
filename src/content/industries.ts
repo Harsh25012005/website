@@ -188,7 +188,7 @@ export const industries: IndustryPage[] = [
         }),
       },
     ],
-    relatedProjects: ['zenith', 'expenza'],
+    relatedProjects: ['truefit', 'zenith', 'expenza'],
     relatedServices: ['saas-product-design', 'dashboard-ux-design', 'design-systems'],
   },
   {
