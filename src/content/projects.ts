@@ -598,6 +598,14 @@ export const projects: Project[] = [
         ],
       },
     },
+    outcomeLink: {
+      label: {
+        en: 'Visit the live website',
+        es: 'Visitar la web publicada',
+        fr: 'Voir le site en ligne',
+      },
+      href: 'https://truefitfortailor.vercel.app/',
+    },
     faqs: [
       {
         question: {
